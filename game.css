@@ -128,3 +128,31 @@ body:has(#dialog:not(.hidden)) #pad,body:has(#dialog:not(.hidden)) #joy,body:has
 @media (max-width:520px){#heroSel .hs-row{gap:10px;width:100%}#heroSel .hcard{width:calc(50vw - 38px);padding:8px 6px!important}#heroSel .hcard.on::before{left:-23px}#heroSel canvas{width:144px;height:144px}#heroSel .hs-por{width:64px;height:64px}#heroSel small{font-size:16px}}
 @media (max-height:500px){#heroSel .hs-por{display:none}#heroSel canvas{width:128px;height:128px;margin-top:0}#heroSel small{display:none}#heroSel .ffw{position:relative!important;inset:auto!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;transform:none;margin:0!important}
 #heroSel .hs-title{font-size:18px}}
+
+/* v15 UI pass: overlays own the screen; touch targets and narrow layouts stay clean */
+#heroSel .hs-row{align-items:stretch;height:auto}
+#heroSel .hcard{height:100%;min-height:0;align-self:stretch}
+body:has(#dialog:not(.hidden)) #hud,
+body:has(#dialog:not(.hidden)) #hotbar,
+body:has(#dialog:not(.hidden)) #muteBtn,
+body:has(#dialog:not(.hidden)) #goal,
+body:has(#dialog:not(.hidden)) #keysHelp,
+body:has(#mainMenu:not(.hidden)) #hud,
+body:has(#mainMenu:not(.hidden)) #hotbar,
+body:has(#mainMenu:not(.hidden)) #muteBtn,
+body:has(#mainMenu:not(.hidden)) #goal,
+body:has(#mainMenu:not(.hidden)) #keysHelp,
+body:has(#mainMenu:not(.hidden)) #dialog,
+body:has(#heroSel:not(.hidden)) #hud,
+body:has(#heroSel:not(.hidden)) #hotbar,
+body:has(#heroSel:not(.hidden)) #muteBtn,
+body:has(#heroSel:not(.hidden)) #goal,
+body:has(#heroSel:not(.hidden)) #dialog{display:none!important}
+
+@media (max-width:520px){
+  #goal{top:calc(104px + var(--st))!important;left:calc(10px + var(--sl))!important;right:calc(10px + var(--sr))!important;width:auto!important;max-width:none!important;font-size:13px;padding:6px 10px}
+  #titleMenu button{min-height:44px;font-size:18px}
+  #heroSel .hs-row{align-items:stretch}
+  #heroSel .hcard{height:100%}
+}
+@media (min-width:521px){#titleMenu button{min-height:40px;font-size:18px}}
