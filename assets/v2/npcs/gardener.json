@@ -1,0 +1,2572 @@
+{
+ "frames": {
+  "gardener-idle-e-00": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-idle-e-01": {
+   "frame": {
+    "x": 176,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-idle-e-02": {
+   "frame": {
+    "x": 352,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-idle-e-03": {
+   "frame": {
+    "x": 528,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-walk-e-00": {
+   "frame": {
+    "x": 704,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-e-01": {
+   "frame": {
+    "x": 880,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-e-02": {
+   "frame": {
+    "x": 1056,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-e-03": {
+   "frame": {
+    "x": 1232,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-e-04": {
+   "frame": {
+    "x": 1408,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-e-05": {
+   "frame": {
+    "x": 1584,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-e-06": {
+   "frame": {
+    "x": 1760,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-e-07": {
+   "frame": {
+    "x": 1936,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-idle-se-00": {
+   "frame": {
+    "x": 0,
+    "y": 144,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-idle-se-01": {
+   "frame": {
+    "x": 176,
+    "y": 144,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-idle-se-02": {
+   "frame": {
+    "x": 352,
+    "y": 144,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-idle-se-03": {
+   "frame": {
+    "x": 528,
+    "y": 144,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-walk-se-00": {
+   "frame": {
+    "x": 704,
+    "y": 144,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-se-01": {
+   "frame": {
+    "x": 880,
+    "y": 144,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-se-02": {
+   "frame": {
+    "x": 1056,
+    "y": 144,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-se-03": {
+   "frame": {
+    "x": 1232,
+    "y": 144,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-se-04": {
+   "frame": {
+    "x": 1408,
+    "y": 144,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-se-05": {
+   "frame": {
+    "x": 1584,
+    "y": 144,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-se-06": {
+   "frame": {
+    "x": 1760,
+    "y": 144,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-se-07": {
+   "frame": {
+    "x": 1936,
+    "y": 144,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-idle-s-00": {
+   "frame": {
+    "x": 0,
+    "y": 288,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-idle-s-01": {
+   "frame": {
+    "x": 176,
+    "y": 288,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-idle-s-02": {
+   "frame": {
+    "x": 352,
+    "y": 288,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-idle-s-03": {
+   "frame": {
+    "x": 528,
+    "y": 288,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-walk-s-00": {
+   "frame": {
+    "x": 704,
+    "y": 288,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-s-01": {
+   "frame": {
+    "x": 880,
+    "y": 288,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-s-02": {
+   "frame": {
+    "x": 1056,
+    "y": 288,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-s-03": {
+   "frame": {
+    "x": 1232,
+    "y": 288,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-s-04": {
+   "frame": {
+    "x": 1408,
+    "y": 288,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-s-05": {
+   "frame": {
+    "x": 1584,
+    "y": 288,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-s-06": {
+   "frame": {
+    "x": 1760,
+    "y": 288,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-s-07": {
+   "frame": {
+    "x": 1936,
+    "y": 288,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-idle-sw-00": {
+   "frame": {
+    "x": 0,
+    "y": 432,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-idle-sw-01": {
+   "frame": {
+    "x": 176,
+    "y": 432,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-idle-sw-02": {
+   "frame": {
+    "x": 352,
+    "y": 432,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-idle-sw-03": {
+   "frame": {
+    "x": 528,
+    "y": 432,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-walk-sw-00": {
+   "frame": {
+    "x": 704,
+    "y": 432,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-sw-01": {
+   "frame": {
+    "x": 880,
+    "y": 432,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-sw-02": {
+   "frame": {
+    "x": 1056,
+    "y": 432,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-sw-03": {
+   "frame": {
+    "x": 1232,
+    "y": 432,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-sw-04": {
+   "frame": {
+    "x": 1408,
+    "y": 432,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-sw-05": {
+   "frame": {
+    "x": 1584,
+    "y": 432,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-sw-06": {
+   "frame": {
+    "x": 1760,
+    "y": 432,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-sw-07": {
+   "frame": {
+    "x": 1936,
+    "y": 432,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-idle-w-00": {
+   "frame": {
+    "x": 0,
+    "y": 576,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-idle-w-01": {
+   "frame": {
+    "x": 176,
+    "y": 576,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-idle-w-02": {
+   "frame": {
+    "x": 352,
+    "y": 576,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-idle-w-03": {
+   "frame": {
+    "x": 528,
+    "y": 576,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-walk-w-00": {
+   "frame": {
+    "x": 704,
+    "y": 576,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-w-01": {
+   "frame": {
+    "x": 880,
+    "y": 576,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-w-02": {
+   "frame": {
+    "x": 1056,
+    "y": 576,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-w-03": {
+   "frame": {
+    "x": 1232,
+    "y": 576,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-w-04": {
+   "frame": {
+    "x": 1408,
+    "y": 576,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-w-05": {
+   "frame": {
+    "x": 1584,
+    "y": 576,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-w-06": {
+   "frame": {
+    "x": 1760,
+    "y": 576,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-w-07": {
+   "frame": {
+    "x": 1936,
+    "y": 576,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-idle-nw-00": {
+   "frame": {
+    "x": 0,
+    "y": 720,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-idle-nw-01": {
+   "frame": {
+    "x": 176,
+    "y": 720,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-idle-nw-02": {
+   "frame": {
+    "x": 352,
+    "y": 720,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-idle-nw-03": {
+   "frame": {
+    "x": 528,
+    "y": 720,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-walk-nw-00": {
+   "frame": {
+    "x": 704,
+    "y": 720,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-nw-01": {
+   "frame": {
+    "x": 880,
+    "y": 720,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-nw-02": {
+   "frame": {
+    "x": 1056,
+    "y": 720,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-nw-03": {
+   "frame": {
+    "x": 1232,
+    "y": 720,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-nw-04": {
+   "frame": {
+    "x": 1408,
+    "y": 720,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-nw-05": {
+   "frame": {
+    "x": 1584,
+    "y": 720,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-nw-06": {
+   "frame": {
+    "x": 1760,
+    "y": 720,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-nw-07": {
+   "frame": {
+    "x": 1936,
+    "y": 720,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-idle-n-00": {
+   "frame": {
+    "x": 0,
+    "y": 864,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-idle-n-01": {
+   "frame": {
+    "x": 176,
+    "y": 864,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-idle-n-02": {
+   "frame": {
+    "x": 352,
+    "y": 864,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-idle-n-03": {
+   "frame": {
+    "x": 528,
+    "y": 864,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-walk-n-00": {
+   "frame": {
+    "x": 704,
+    "y": 864,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-n-01": {
+   "frame": {
+    "x": 880,
+    "y": 864,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-n-02": {
+   "frame": {
+    "x": 1056,
+    "y": 864,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-n-03": {
+   "frame": {
+    "x": 1232,
+    "y": 864,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-n-04": {
+   "frame": {
+    "x": 1408,
+    "y": 864,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-n-05": {
+   "frame": {
+    "x": 1584,
+    "y": 864,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-n-06": {
+   "frame": {
+    "x": 1760,
+    "y": 864,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-n-07": {
+   "frame": {
+    "x": 1936,
+    "y": 864,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-idle-ne-00": {
+   "frame": {
+    "x": 0,
+    "y": 1008,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-idle-ne-01": {
+   "frame": {
+    "x": 176,
+    "y": 1008,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-idle-ne-02": {
+   "frame": {
+    "x": 352,
+    "y": 1008,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-idle-ne-03": {
+   "frame": {
+    "x": 528,
+    "y": 1008,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "gardener-walk-ne-00": {
+   "frame": {
+    "x": 704,
+    "y": 1008,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-ne-01": {
+   "frame": {
+    "x": 880,
+    "y": 1008,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-ne-02": {
+   "frame": {
+    "x": 1056,
+    "y": 1008,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-ne-03": {
+   "frame": {
+    "x": 1232,
+    "y": 1008,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-ne-04": {
+   "frame": {
+    "x": 1408,
+    "y": 1008,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-ne-05": {
+   "frame": {
+    "x": 1584,
+    "y": 1008,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-ne-06": {
+   "frame": {
+    "x": 1760,
+    "y": 1008,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "gardener-walk-ne-07": {
+   "frame": {
+    "x": 1936,
+    "y": 1008,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  }
+ },
+ "animations": {
+  "idle-e": [
+   "gardener-idle-e-00",
+   "gardener-idle-e-01",
+   "gardener-idle-e-02",
+   "gardener-idle-e-03"
+  ],
+  "walk-e": [
+   "gardener-walk-e-00",
+   "gardener-walk-e-01",
+   "gardener-walk-e-02",
+   "gardener-walk-e-03",
+   "gardener-walk-e-04",
+   "gardener-walk-e-05",
+   "gardener-walk-e-06",
+   "gardener-walk-e-07"
+  ],
+  "idle-se": [
+   "gardener-idle-se-00",
+   "gardener-idle-se-01",
+   "gardener-idle-se-02",
+   "gardener-idle-se-03"
+  ],
+  "walk-se": [
+   "gardener-walk-se-00",
+   "gardener-walk-se-01",
+   "gardener-walk-se-02",
+   "gardener-walk-se-03",
+   "gardener-walk-se-04",
+   "gardener-walk-se-05",
+   "gardener-walk-se-06",
+   "gardener-walk-se-07"
+  ],
+  "idle-s": [
+   "gardener-idle-s-00",
+   "gardener-idle-s-01",
+   "gardener-idle-s-02",
+   "gardener-idle-s-03"
+  ],
+  "walk-s": [
+   "gardener-walk-s-00",
+   "gardener-walk-s-01",
+   "gardener-walk-s-02",
+   "gardener-walk-s-03",
+   "gardener-walk-s-04",
+   "gardener-walk-s-05",
+   "gardener-walk-s-06",
+   "gardener-walk-s-07"
+  ],
+  "idle-sw": [
+   "gardener-idle-sw-00",
+   "gardener-idle-sw-01",
+   "gardener-idle-sw-02",
+   "gardener-idle-sw-03"
+  ],
+  "walk-sw": [
+   "gardener-walk-sw-00",
+   "gardener-walk-sw-01",
+   "gardener-walk-sw-02",
+   "gardener-walk-sw-03",
+   "gardener-walk-sw-04",
+   "gardener-walk-sw-05",
+   "gardener-walk-sw-06",
+   "gardener-walk-sw-07"
+  ],
+  "idle-w": [
+   "gardener-idle-w-00",
+   "gardener-idle-w-01",
+   "gardener-idle-w-02",
+   "gardener-idle-w-03"
+  ],
+  "walk-w": [
+   "gardener-walk-w-00",
+   "gardener-walk-w-01",
+   "gardener-walk-w-02",
+   "gardener-walk-w-03",
+   "gardener-walk-w-04",
+   "gardener-walk-w-05",
+   "gardener-walk-w-06",
+   "gardener-walk-w-07"
+  ],
+  "idle-nw": [
+   "gardener-idle-nw-00",
+   "gardener-idle-nw-01",
+   "gardener-idle-nw-02",
+   "gardener-idle-nw-03"
+  ],
+  "walk-nw": [
+   "gardener-walk-nw-00",
+   "gardener-walk-nw-01",
+   "gardener-walk-nw-02",
+   "gardener-walk-nw-03",
+   "gardener-walk-nw-04",
+   "gardener-walk-nw-05",
+   "gardener-walk-nw-06",
+   "gardener-walk-nw-07"
+  ],
+  "idle-n": [
+   "gardener-idle-n-00",
+   "gardener-idle-n-01",
+   "gardener-idle-n-02",
+   "gardener-idle-n-03"
+  ],
+  "walk-n": [
+   "gardener-walk-n-00",
+   "gardener-walk-n-01",
+   "gardener-walk-n-02",
+   "gardener-walk-n-03",
+   "gardener-walk-n-04",
+   "gardener-walk-n-05",
+   "gardener-walk-n-06",
+   "gardener-walk-n-07"
+  ],
+  "idle-ne": [
+   "gardener-idle-ne-00",
+   "gardener-idle-ne-01",
+   "gardener-idle-ne-02",
+   "gardener-idle-ne-03"
+  ],
+  "walk-ne": [
+   "gardener-walk-ne-00",
+   "gardener-walk-ne-01",
+   "gardener-walk-ne-02",
+   "gardener-walk-ne-03",
+   "gardener-walk-ne-04",
+   "gardener-walk-ne-05",
+   "gardener-walk-ne-06",
+   "gardener-walk-ne-07"
+  ]
+ },
+ "meta": {
+  "app": "https://vinish.dev/",
+  "version": "1.0",
+  "image": "gardener.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 2112,
+   "h": 1152
+  },
+  "scale": "1",
+  "vinish": {
+   "cell": [
+    176,
+    144
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "directions": [
+    "e",
+    "se",
+    "s",
+    "sw",
+    "w",
+    "nw",
+    "n",
+    "ne"
+   ],
+   "directionRule": "row d faces d x 45 degrees clockwise from east: e, se, s, sw, w, nw, n, ne",
+   "pixelsPerMetre": 64,
+   "cameraElevation": 50,
+   "fps": {
+    "idle": 4,
+    "walk": 10
+   }
+  }
+ }
+}

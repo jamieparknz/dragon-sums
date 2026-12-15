@@ -197,7 +197,8 @@ function buildProps() {
     const p = forest ? 0.9 : (z < 34 + Math.sin(x * .3) * 3 ? 0.35 : 0.04);
     if (R() > p) continue; if (!freeTile(x, z, forest ? .9 : 1.6)) continue;
     if (Math.hypot(x - VILLAGE.x, z - VILLAGE.z) < 15 && !forest) continue;
-    const type = R() < (z < 30 ? .55 : .3) ? 'pine' : 'oak';
+    const rt = R();
+    const type = rt < .12 ? 'blossom' : rt < .24 ? 'willow' : rt < .62 ? 'pine' : 'oak';
     addProp({ type, x, z, s: 2.6 + R() * 1.4 }); addSolid({ x, z, r: .42 });
   }
   for (let i = 0; i < 260; i++) { const x = 4 + R() * (MW - 8), z = 4 + R() * (MH - 8); if (!freeTile(x, z, .8)) continue;
@@ -554,6 +555,23 @@ const H = { x: VILLAGE.x + 2, z: VILLAGE.z + 3, vx: 0, vz: 0, fx: 0, fz: 1, stat
 let hero, heroShadow, heroStars, carryMesh;
 // v10: two original heroes (tools/hero10.py): 96px frames, 8 true view rows per block, clips in hero10.json
 const HERO_PPU = 36; let HK = LS.getItem('ds10hero') || 'trainer', HMETA = null; const HERO_SHEETS = {};
+// v13: open-source 2D character packs (vinish.dev, CC BY 4.0). 8 rows of directions,
+// 4 idle + 8 walk frames per row, 12 columns per row.
+const HERO2_KIND = { trainer: 'barbarian', blade: 'black-knight' };
+const HERO2_META = {
+  barbarian: { fw: 184, fh: 144, cols: 12, views: 8, ppu: 73.6, clips: { idle: [0, 4], walk: [4, 8] } },
+  'black-knight': { fw: 184, fh: 144, cols: 12, views: 8, ppu: 73.6, clips: { idle: [0, 4], walk: [4, 8] } }
+};
+const HERO2_SHEETS = {};
+const MON2_KIND = { addition: 'zombie-walker', subtraction: 'zombie-rotten', times: 'zombie-brute', division: 'zombie-nurse', fractions: 'zombie-bloated', mixed: 'zombie-prisoner', doubling: 'zombie-soldier', bonds: 'zombie-woman' };
+const MON2_META = {};
+for (const k of Object.values(MON2_KIND)) MON2_META[k] = { fw: 224, fh: 176, cols: 12, views: 8, ppu: 89.6, clips: { idle: [0, 4], walk: [4, 8] } };
+const NPC2_META = {
+  grandma: { fw: 176, fh: 144, cols: 12, views: 8, ppu: 70.4, clips: { idle: [0, 4], walk: [4, 8] } },
+  gardener: { fw: 176, fh: 144, cols: 12, views: 8, ppu: 70.4, clips: { idle: [0, 4], walk: [4, 8] } },
+  mayor: { fw: 176, fh: 144, cols: 12, views: 8, ppu: 70.4, clips: { idle: [0, 4], walk: [4, 8] } }
+};
+const MON2_SHEETS = {}; const NPC2_SHEETS = {};
 const HEROES10 = { trainer: { name: 'Kip', role: 'Trainer', blurb: 'Eager dragon tamer. Cap, satchel, crystal baton. Quick combos.' },
   blade: { name: 'Rook', role: 'Blade', blurb: 'Cool swordsman with a giant crystal-edged blade. Big sweeping slashes.' } };
 function makeHero() {
@@ -563,24 +581,52 @@ function makeHero() {
 }
 function setHeroKind(k) { HK = HEROES10[k] ? k : 'trainer'; G.heroKind = HK; LS.setItem('ds10hero', HK); SHEETS.hero = HERO_SHEETS[HK];
   if (!hero) return; if (hero.userData.spr) hero.remove(hero.userData.spr);
-  const spr = spriteMesh(SHEETS.hero, HERO_PPU, HK === 'blade' ? .42 : .32, 96 - 89); hero.add(spr); hero.userData.spr = spr;
+  const k2 = VIEW2D ? (HERO2_KIND[HK] || HK) : null;
+  const sh = k2 && HERO2_SHEETS[k2] ? HERO2_SHEETS[k2] : SHEETS.hero;
+  const ppu = k2 && HERO2_META[k2] ? HERO2_META[k2].ppu : HERO_PPU;
+  const spr = spriteMesh(sh, ppu, HK === 'blade' ? .42 : .32, 96 - 89); hero.add(spr); hero.userData.spr = spr;
   Object.assign(spr.material, { polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -60 }); // taller sprite: don't let terrain steps behind slice through it
   if (G.mode === 'play') { $('hudPortrait').innerHTML = ''; $('hudPortrait').append(FF.artPortrait(`heroes/${HK}_portrait.png`, 56)); } }
-function heroFrame(t) {
-  const spr = hero.userData.spr, M = HMETA[HK];
-  // v10: 8 true facings (S, SE, E, NE, N, NW, W, SW rows); walk/run frames advance with distance (no foot slide)
-  const k = Math.round(Math.atan2(H.fx, H.fz) * 180 / Math.PI / 45), view = k >= 0 ? k % 8 : 8 + k;
+function dirRow(fx, fz) { // v13: vinish 8-direction order E, SE, S, SW, W, NW, N, NE
+  const deg = Math.atan2(fx, fz) * 180 / Math.PI;
+  return ((Math.round((90 - deg) / 45)) % 8 + 8) % 8;
+}
+function hero2Col(t, M) {
   const A = M.clips, clip = (c, f) => A[c][0] + (((f % A[c][1]) + A[c][1]) % A[c][1]);
-  const now = performance.now() / 1000; let col;
-  if (H.state === 'slash') col = clip('slash', (H.combo | 0) * 3 + Math.min(2, Math.floor(H.st / .08)));
-  else if (H.state === 'roll') col = clip('roll', Math.min(5, Math.floor(H.st / .055)));
-  else if (H.state === 'hurt') col = clip('hurt', Math.min(1, Math.floor(H.st / .12)));
-  else if (H.mountAnim && now - H.mountAnim.t0 < .6) col = clip(H.mountAnim.clip, Math.min(5, Math.floor((now - H.mountAnim.t0) / .1)));
-  else if (RIDE.on) col = clip('ride', Math.floor(t * (H.state === 'idle' ? 4 : H.state === 'run' ? 18 : 14)));
-  else if (H.state === 'walk') col = clip('walk', Math.floor(H.steps * 4));
-  else if (H.state === 'run') col = clip('run', Math.floor(H.steps * 4));
-  else if (H.victoryT && now - H.victoryT < 1.1) col = clip('victory', Math.min(5, Math.floor((now - H.victoryT) / .09)));
-  else { let f = Math.floor(t * 5); if (f % 4 === 3 && f % 20 !== 3) f = 1; col = clip('idle', f); } // blink only every 5th breath
+  const now = performance.now() / 1000;
+  if (H.state === 'slash') return clip('walk', Math.floor(H.st * 22) % 8);
+  if (H.state === 'roll') return clip('walk', Math.floor(H.st * 18) % 8);
+  if (H.state === 'hurt') return clip('idle', Math.min(3, Math.floor(H.st * 10) % 4));
+  if (H.mountAnim && now - H.mountAnim.t0 < .6) return clip('walk', Math.floor((now - H.mountAnim.t0) * 12) % 8);
+  if (RIDE.on) return clip('walk', Math.floor(t * (H.state === 'idle' ? 5 : 14)) % 8);
+  if (H.state === 'walk') return clip('walk', Math.floor(H.steps * 5) % 8);
+  if (H.state === 'run') return clip('walk', Math.floor(H.steps * 8) % 8);
+  if (H.victoryT && now - H.victoryT < 1.1) return clip('idle', Math.floor((now - H.victoryT) * 8) % 4);
+  let f = Math.floor(t * 5); if (f % 4 === 3 && f % 20 !== 3) f = 1;
+  return clip('idle', f); // blink only every 5th breath
+}
+function heroFrame(t) {
+  const spr = hero.userData.spr;
+  const m2 = VIEW2D ? HERO2_META[HERO2_KIND[HK] || HK] : null;
+  const M = m2 || HMETA[HK];
+  const now = performance.now() / 1000; let col, view;
+  if (m2) {
+    view = dirRow(H.fx, H.fz);
+    col = hero2Col(t, M);
+  } else {
+    // v10: 8 true facings (S, SE, E, NE, N, NW, W, SW rows); walk/run frames advance with distance (no foot slide)
+    const k = Math.round(Math.atan2(H.fx, H.fz) * 180 / Math.PI / 45); view = k >= 0 ? k % 8 : 8 + k;
+    const A = M.clips, clip = (c, f) => A[c][0] + (((f % A[c][1]) + A[c][1]) % A[c][1]);
+    if (H.state === 'slash') col = clip('slash', (H.combo | 0) * 3 + Math.min(2, Math.floor(H.st / .08)));
+    else if (H.state === 'roll') col = clip('roll', Math.min(5, Math.floor(H.st / .055)));
+    else if (H.state === 'hurt') col = clip('hurt', Math.min(1, Math.floor(H.st / .12)));
+    else if (H.mountAnim && now - H.mountAnim.t0 < .6) col = clip(H.mountAnim.clip, Math.min(5, Math.floor((now - H.mountAnim.t0) / .1)));
+    else if (RIDE.on) col = clip('ride', Math.floor(t * (H.state === 'idle' ? 4 : H.state === 'run' ? 18 : 14)));
+    else if (H.state === 'walk') col = clip('walk', Math.floor(H.steps * 4));
+    else if (H.state === 'run') col = clip('run', Math.floor(H.steps * 4));
+    else if (H.victoryT && now - H.victoryT < 1.1) col = clip('victory', Math.min(5, Math.floor((now - H.victoryT) / .09)));
+    else { let f = Math.floor(t * 5); if (f % 4 === 3 && f % 20 !== 3) f = 1; col = clip('idle', f); } // blink only every 5th breath
+  }
   setFrame(spr, col % M.cols, Math.floor(col / M.cols) * M.views + view, false);
   spr.scale.set(1, 1, 1); spr.rotation.z = 0; spr.position.y = 0;
   spr.material.emissive.setRGB(1, 1, 1); spr.material.emissiveIntensity = (H.inv > 0 && Math.floor(H.inv * 16) % 2) ? 1.6 : .32;
@@ -607,7 +653,10 @@ function makeMonsters() {
 }
 function spawnMon(x, z, kind, id) {
   const m = { id, kind, home: { x, z }, x, z, vx: 0, vz: 0, state: 'wander', t: Math.random() * 2, guard: 30, maxGuard: 30, dead: false, flip: false, wx: 0, wz: 0, hitT: 0, lunge: null };
-  m.mesh = spriteMesh(SHEETS['mon_' + kind], 27, .3); scene.add(m.mesh); m.shadow = blob(1.3);
+  const k2 = VIEW2D ? (MON2_KIND[kind] || 'zombie-walker') : null;
+  const sh = k2 && MON2_SHEETS[k2] ? MON2_SHEETS[k2] : SHEETS['mon_' + kind];
+  const ppu = k2 && MON2_META[k2] ? MON2_META[k2].ppu : 27;
+  m.mesh = spriteMesh(sh, ppu, .3); scene.add(m.mesh); m.shadow = blob(1.3);
   m.shield = new THREE.Sprite(new THREE.SpriteMaterial({ map: shieldTex, transparent: true, depthWrite: false, opacity: .5, blending: THREE.AdditiveBlending })); m.shield.scale.set(2, 2, 1); scene.add(m.shield);
   mons[id] = m; return m;
 }
@@ -632,10 +681,21 @@ function monUpdate(m, dt, t) {
   }
   // visuals: bob, telegraph flash + crouch, hit flash
   const tele = m.state === 'tele', bob = 0;
-  const my = gy(m.x, m.z); m.mesh.position.set(m.x, my, m.z); m.mesh.quaternion.copy(camera.quaternion);
-  const fr = m.hitT > 0 ? MR('hit', 0) : m.state === 'stun' ? MR('hit', 1) : tele ? MR('tele', Math.floor(m.t / .65 * 4), true) : m.state === 'lunge' ? MR('lunge', Math.floor(m.t / .26 * 4), true)
-    : m.state === 'chase' ? MR('walk', Math.floor(t * 9)) : m.state === 'wander' && (m.wx || m.wz) ? MR('walk', Math.floor(t * 6)) : MR('idle', Math.floor(t * 4 + m.id));
-  setFrame(m.mesh, fr[0], fr[1], m.flip); m.mesh.material.emissiveIntensity = .3;
+  const my = gy(m.x, m.z); m.mesh.position.set(m.x, my, m.z); if (!VIEW2D) m.mesh.quaternion.copy(camera.quaternion);
+  const m2 = VIEW2D ? MON2_META[MON2_KIND[m.kind] || 'zombie-walker'] : null;
+  if (m2) {
+    const moving = m.state === 'chase' || (m.state === 'wander' && (m.wx || m.wz)) || m.state === 'lunge';
+    const dxv = m.state === 'chase' ? dx : m.lunge ? m.lunge.x : m.wx;
+    const dzv = m.state === 'chase' ? dz : m.lunge ? m.lunge.z : m.wz;
+    const row = moving ? dirRow(dxv, dzv) : 2;
+    const col = m.hitT > 0 ? (Math.floor(t * 12) % 2) : m.state === 'stun' ? 0 : moving ? 4 + Math.floor(t * 8) % 8 : Math.floor(t * 4 + m.id) % 4;
+    setFrame(m.mesh, col, row * 8, false);
+    m.mesh.material.emissiveIntensity = m.hitT > 0 ? 2.2 : .3;
+  } else {
+    const fr = m.hitT > 0 ? MR('hit', 0) : m.state === 'stun' ? MR('hit', 1) : tele ? MR('tele', Math.floor(m.t / .65 * 4), true) : m.state === 'lunge' ? MR('lunge', Math.floor(m.t / .26 * 4), true)
+      : m.state === 'chase' ? MR('walk', Math.floor(t * 9)) : m.state === 'wander' && (m.wx || m.wz) ? MR('walk', Math.floor(t * 6)) : MR('idle', Math.floor(t * 4 + m.id));
+    setFrame(m.mesh, fr[0], fr[1], m.flip); m.mesh.material.emissiveIntensity = .3;
+  }
   m.shadow.position.set(m.x, my + .02, m.z);
   m.shield.position.set(m.x, my + .85 + bob, m.z); m.shield.material.opacity = (.25 + .15 * Math.sin(t * 4 + m.id)) * (m.guard / m.maxGuard * .7 + .3);
 }
@@ -714,7 +774,8 @@ async function openQuestion(m) {
   if (ok) finisher(m);
   else { m.guard = m.maxGuard; m.state = 'recover'; m.t = 0; dmgNum(m.x, 1.8, m.z, 'Shield up!', 'info'); }
 }
-function shatterFX(m) { const mesh = m.mesh; let f = 0; const step = () => { if (f >= ANIM.mon.shatter[1]) { scene.remove(mesh); return; } setFrame(mesh, f, ANIM.mon.shatter[0], m.flip); mesh.quaternion.copy(camera.quaternion); f++; setTimeout(step, 70); }; step(); }
+function shatterFX(m) { const mesh = m.mesh; if (VIEW2D) { let f = 0; const step = () => { if (f >= 8) { scene.remove(mesh); m.mesh.visible = false; return; } setFrame(mesh, f % 4, 0, false); mesh.material.emissiveIntensity = f % 2 ? 2.2 : .3; f++; setTimeout(step, 70); }; step(); return; }
+  let f = 0; const step = () => { if (f >= ANIM.mon.shatter[1]) { scene.remove(mesh); return; } setFrame(mesh, f, ANIM.mon.shatter[0], m.flip); mesh.quaternion.copy(camera.quaternion); f++; setTimeout(step, 70); }; step(); }
 async function finisher(m) {
   H.fx = m.x - H.x; H.fz = m.z - H.z; const l = Math.hypot(H.fx, H.fz) || 1; H.fx /= l; H.fz /= l;
   H.state = 'slash'; H.st = 0; H.hitDone = true; slashVFX(true); sfx('slash'); hitStop(.12); shake(.5, .35);
@@ -984,6 +1045,46 @@ function build2DTiles() {
   TILE2D.cliff = [0, 1, 2, 3].map(cliff);
 }
 
+// v13: vinish 128px top-down tilesets, drawn at the same world scale as the old 16px tiles
+const T2D_COLS = 16, T2D_TS = 128;
+function t2dImg(pack, idx) {
+  const img = pack === 'town' ? T2D.town : T2D.grass;
+  if (!img) return null;
+  return { img, x: (idx % T2D_COLS) * T2D_TS, y: Math.floor(idx / T2D_COLS) * T2D_TS, w: T2D_TS, h: T2D_TS };
+}
+function edgeIdx(mask, map) { return map[mask] || 0; }
+function waterEdgeIdx(x, z) {
+  const n = tileAt(x, z - 1) === T_WATER, e = tileAt(x + 1, z) === T_WATER, s = tileAt(x, z + 1) === T_WATER, w = tileAt(x - 1, z) === T_WATER;
+  const mask = (n ? 1 : 0) | (e ? 2 : 0) | (s ? 4 : 0) | (w ? 8 : 0);
+  return edgeIdx(mask, { 1: 19, 2: 26, 4: 28, 8: 21, 3: 27, 9: 23, 6: 30, 12: 29, 5: 22, 10: 25, 15: 31, 7: 23, 11: 27, 13: 29, 14: 30 });
+}
+function pathEdgeIdx(x, z) {
+  const n = tileAt(x, z - 1) === T_DIRT || tileAt(x, z - 1) === T_PLANK;
+  const e = tileAt(x + 1, z) === T_DIRT || tileAt(x + 1, z) === T_PLANK;
+  const s = tileAt(x, z + 1) === T_DIRT || tileAt(x, z + 1) === T_PLANK;
+  const w = tileAt(x - 1, z) === T_DIRT || tileAt(x - 1, z) === T_PLANK;
+  const mask = (n ? 1 : 0) | (e ? 2 : 0) | (s ? 4 : 0) | (w ? 8 : 0);
+  return edgeIdx(mask, { 1: 35, 2: 42, 4: 44, 8: 37, 3: 43, 9: 39, 6: 46, 12: 45, 5: 38, 10: 41, 15: 47, 7: 39, 11: 43, 13: 45, 14: 46 });
+}
+function kerbEdgeIdx(x, z) {
+  const n = tileAt(x, z - 1) === T_COBBLE, e = tileAt(x + 1, z) === T_COBBLE, s = tileAt(x, z + 1) === T_COBBLE, w = tileAt(x - 1, z) === T_COBBLE;
+  const mask = (n ? 1 : 0) | (e ? 2 : 0) | (s ? 4 : 0) | (w ? 8 : 0);
+  return edgeIdx(mask, { 1: 19, 2: 26, 4: 28, 8: 21, 3: 27, 9: 23, 6: 30, 12: 29, 5: 22, 10: 25, 15: 31, 7: 23, 11: 27, 13: 29, 14: 30 });
+}
+function terrainTile(x, z) {
+  const code = MAP[z * MW + x];
+  if (code === T_WATER) return t2dImg('grass', 31);
+  if (code === T_CLIFF) { const ci = (hash(x, z, 4) * 4) | 0; return { img: TILE2D.cliff[ci], x: 0, y: 0, w: 16, h: 16 }; }
+  if (code === T_COBBLE) return t2dImg('town', [0, 1, 2][(hash(x, z, 2) * 3) | 0]);
+  if (code === T_PLANK) return t2dImg('grass', 7);
+  if (code === T_DIRT) return t2dImg('grass', [4, 5][(hash(x, z, 3) * 2) | 0]);
+  if (code === T_SAND) return t2dImg('grass', 6);
+  const w = waterEdgeIdx(x, z); if (w) return t2dImg('grass', w);
+  const p = pathEdgeIdx(x, z); if (p) return t2dImg('grass', p);
+  const r = kerbEdgeIdx(x, z); if (r) return t2dImg('town', r);
+  return t2dImg('grass', [0, 1, 2, 3][(hash(x, z, 2) * 4) | 0]);
+}
+
 function resize2D() {
   VW = innerWidth; VH = innerHeight;
   DPR = Math.min(devicePixelRatio || 1, 2);
@@ -1102,13 +1203,42 @@ function drawStepRock2D(p, sx, sy, scale, t) {
 
 function drawProp2D(p, sx, sy, scale, t) {
   const type = p.type;
-  if (type === 'oak' || type === 'pine') {
-    const img = ART['tree_' + type]; if (!img) return;
-    shadow2D(sx, sy + 1, p.s * scale * 1.25, p.s * scale * .5, .3);
-    const h = p.s * scale, w = h * img.width / img.height;
-    g2.drawImage(img, sx - w / 2, sy - h, w, h); return;
+  const TREE2 = { oak: 'roundTree', pine: 'pineTree', blossom: 'blossomTree', willow: 'willowTree' };
+  if (TREE2[type]) {
+    const img = PROP2[TREE2[type]];
+    if (img) {
+      shadow2D(sx, sy + 1, p.s * scale * 1.25, p.s * scale * .5, .3);
+      const w = p.s * scale, h = w * img.height / img.width;
+      g2.drawImage(img, sx - w / 2, sy - h, w, h); return;
+    }
+    const old = ART['tree_' + type];
+    if (old) { shadow2D(sx, sy + 1, p.s * scale * 1.25, p.s * scale * .5, .3); const h = p.s * scale, w = h * old.width / old.height; g2.drawImage(old, sx - w / 2, sy - h, w, h); return; }
+    return;
   }
-  if (type === 'house') { drawHouse2D(p, sx, sy, scale); return; }
+  if (type === 'house') {
+    const img = PROP2[p.scheme === 'red' ? 'thatchedCottage' : 'halfTimberedHouse'];
+    if (img) {
+      const w = p.w * scale * 1.12, h = w * img.height / img.width;
+      g2.drawImage(img, sx - w / 2, sy - h, w, h); return;
+    }
+    drawHouse2D(p, sx, sy, scale); return;
+  }
+  if (type === 'bush') {
+    const img = PROP2.berryBush;
+    if (img) { const w = 1.9 * scale, h = w * img.height / img.width; shadow2D(sx, sy + 1, w * 1.1, Math.max(4, h * .35), .3); g2.drawImage(img, sx - w / 2, sy - h, w, h); return; }
+  }
+  if (type === 'stump') {
+    const img = PROP2.treeStump;
+    if (img) { const w = 1.4 * scale, h = w * img.height / img.width; shadow2D(sx, sy + 1, w * 1.1, Math.max(4, h * .35), .3); g2.drawImage(img, sx - w / 2, sy - h, w, h); return; }
+  }
+  if (type === 'rock') {
+    const img = PROP2.graniteBoulder;
+    if (img) { const w = 2.4 * scale, h = w * img.height / img.width; shadow2D(sx, sy + 1, w * 1.1, Math.max(4, h * .35), .3); g2.drawImage(img, sx - w / 2, sy - h, w, h); return; }
+  }
+  if (type === 'fence') {
+    const img = PROP2.picketFence;
+    if (img) { const w = 3 * scale, h = w * img.height / img.width; shadow2D(sx, sy + 1, w * 1.1, Math.max(4, h * .35), .3); g2.drawImage(img, sx - w / 2, sy - h, w, h); return; }
+  }
   if (type === 'npc') { if (NPC.mesh) drawChar2D(NPC.mesh, sx, sy, scale, t, NPC); return; }
   if (type === 'fire') { drawFire2D(p, sx, sy, scale, t); return; }
   if (type === 'circle') { drawCircle2D(p, sx, sy, scale, t); return; }
@@ -1164,13 +1294,10 @@ function draw2D(dt, t) {
   const z0 = clamp(Math.floor(cam2.z - VH / (2 * s) - 1), 0, MH - 1);
   const z1 = clamp(Math.ceil(cam2.z + VH / (2 * s) + 1), 0, MH - 1);
   for (let z = z0; z <= z1; z++) for (let x = x0; x <= x1; x++) {
-    const code = MAP[z * MW + x];
-    let img;
-    if (code === T_WATER) img = TILE2D.water[((Math.floor(t * 3 + x * .7 + z * 1.3)) % 4 + 4) % 4];
-    else if (code === T_CLIFF) img = TILE2D.cliff[(hash(x, z, 4) * 4) | 0];
-    else { const name = TILE_NAME[code]; if (!name) continue; img = TILE[name][(hash(x, z, 2) * 4) | 0]; }
+    const tile = terrainTile(x, z);
+    if (!tile) continue;
     const dx = (x - cam2.x) * s + VW / 2 + ox, dy = (z - cam2.z) * s + VH / 2 + oy;
-    g2.drawImage(img, 0, 0, 16, 16, dx, dy, s, s);
+    g2.drawImage(tile.img, tile.x, tile.y, tile.w, tile.h, dx, dy, s, s);
   }
   const list = [];
   for (const arr of PROPS.values()) for (const p of arr) {
@@ -1211,6 +1338,20 @@ function draw2D(dt, t) {
   }
 }
 
+// ---------- v13: open-source environment/props (vinish.dev, CC BY 4.0) ----------
+const T2D = { grass: null, town: null };
+const PROP2 = {};
+const PROP2_DEFS = {
+  roundTree: 'trees/round-tree.png', pineTree: 'trees/pine-tree.png', blossomTree: 'trees/blossom-tree.png', willowTree: 'trees/willow-tree.png',
+  berryBush: 'trees/berry-bush.png', treeStump: 'trees/tree-stump.png', sunflower: 'trees/sunflower.png', toadstool: 'trees/toadstool.png', tulipPatch: 'trees/tulip-patch.png',
+  graniteBoulder: 'rocks/granite-boulder.png', boulderSet: 'rocks/boulder-set.png', rockPile: 'rocks/rock-pile.png', steppingStones: 'rocks/stepping-stones.png',
+  rockArch: 'rocks/rock-arch.png', cliffWall: 'rocks/granite-cliff-wall.png', cliffCorner: 'rocks/granite-cliff-outer-corner.png',
+  picketFence: 'fences/white-picket-fence.png', closeboardFence: 'fences/closeboard-fence.png', splitRailFence: 'fences/split-rail-fence.png', dryStoneWall: 'fences/dry-stone-wall.png',
+  thatchedCottage: 'buildings/thatched-cottage.png', halfTimberedHouse: 'buildings/half-timbered-house.png', villageInn: 'buildings/village-inn.png',
+  smithy: 'buildings/smithy.png', stoneChurch: 'buildings/stone-church.png', titheBarn: 'buildings/tithe-barn.png', stable: 'buildings/stable.png',
+  granary: 'buildings/granary.png', gatehouse: 'buildings/gatehouse.png', waterMill: 'buildings/water-mill.png', dovecote: 'buildings/dovecote.png', postWindmill: 'buildings/post-windmill.png'
+};
+
 // ---------- boot ----------
 async function startGame(cont) {
   if (cont) load(); else { LS.removeItem('ds7'); }
@@ -1230,8 +1371,15 @@ async function startGame(cont) {
     await Promise.all([im('tree_oak', 'assets/gen/textures/tree_oak.png'), im('tree_pine', 'assets/gen/textures/tree_pine.png'), ...MON_KINDS.map(async k => { SHEETS['mon_' + k] = sheet(await loadImg(`assets/sprites/mon_${k}.png`), 56, 52); }),
       (async () => { ANIM = await (await fetch('assets/sprites/anim.json')).json(); HMETA = await (await fetch('assets/sprites/hero10.json')).json(); })(),
       ...Object.keys(HEROES10).map(async k => { HERO_SHEETS[k] = sheet(await loadImg(`assets/sprites/hero_${k}.png`), 96, 96); }), (async () => { SHEETS.elder = sheet(await loadImg('assets/sprites/npc_elder.png'), 34, 48); })(),
+      ...Object.keys(HERO2_META).map(async k => { HERO2_SHEETS[k] = sheet(await loadImg(`assets/v2/heroes/${k}.png`), HERO2_META[k].fw, HERO2_META[k].fh); }),
+      ...Object.keys(MON2_META).map(async k => { MON2_SHEETS[k] = sheet(await loadImg(`assets/v2/monsters/${k}.png`), MON2_META[k].fw, MON2_META[k].fh); }),
+      ...Object.keys(NPC2_META).map(async k => { NPC2_SHEETS[k] = sheet(await loadImg(`assets/v2/npcs/${k}.png`), NPC2_META[k].fw, NPC2_META[k].fh); }),
+      ...Object.entries(PROP2_DEFS).map(async ([k, p]) => { PROP2[k] = await loadImg('assets/v2/' + p); }),
       ...Object.keys(CLANS).map(async c => { SHEETS['dragon_' + c] = sheet(await loadImg(`assets/sprites/dragonv9_${c}.png`), 64, 56); })]);
+    T2D.grass = await loadImg('assets/v2/tiles/grassland.png');
+    T2D.town = await loadImg('assets/v2/tiles/town.png');
     makeShared(); makeWater(); makeMotes(); makeHero(); makeMonsters(); makeLife();
+    if (VIEW2D && NPC2_SHEETS.grandma) { NPC.mesh = spriteMesh(NPC2_SHEETS.grandma, NPC2_META.grandma.ppu, .32, 0); scene.add(NPC.mesh); }
     if (!VIEW2D) setupPost();
     resize();
     if (!VIEW2D) streamChunks(H.x, H.z, true);
@@ -1259,11 +1407,17 @@ function chooseHero() {
     const mark = () => cards.forEach((c, i) => c.classList.toggle('on', i === sel)); mark();
     let raf; const t0 = performance.now();
     const draw = () => { raf = requestAnimationFrame(draw); const tt = (performance.now() - t0) / 1000;
-      cards.forEach((c, i) => { const k = c.dataset.k, M = HMETA[k], sh = HERO_SHEETS[k], g = c.querySelector('canvas').getContext('2d'); g.imageSmoothingEnabled = false; g.clearRect(0, 0, 96, 96);
-        const on = i === sel, clipN = on ? (Math.floor(tt / 2.4) % 2 ? 'victory' : 'walk') : 'idle', [c0, n] = M.clips[clipN];
+      cards.forEach((c, i) => { const k = c.dataset.k, on = i === sel, g = c.querySelector('canvas').getContext('2d'); g.imageSmoothingEnabled = false; g.clearRect(0, 0, 96, 96);
+        const k2 = VIEW2D ? (HERO2_KIND[k] || k) : null, M = k2 && HERO2_META[k2] ? HERO2_META[k2] : null, sh = k2 && HERO2_SHEETS[k2] ? HERO2_SHEETS[k2] : null;
+        if (M && sh) { const [c0, n] = M.clips['walk'], f = c0 + Math.floor(tt * (on ? 11 : 5)) % n;
+          const view = on ? [0, 1, 2, 7, 6][Math.floor(tt / 1.2) % 5] : 1;
+          g.drawImage(sh.img, (f % M.cols) * M.fw, (Math.floor(f / M.cols) * M.views + view) * M.fh, M.fw, M.fh, 0, 0, 96, 96); return; }
+        const M0 = HMETA[k], sh0 = HERO_SHEETS[k];
+        const clipN = on ? (Math.floor(tt / 2.4) % 2 ? 'victory' : 'walk') : 'idle', [c0, n] = M0.clips[clipN];
         const f = c0 + (clipN === 'victory' ? Math.min(n - 1, Math.floor((tt % 2.4) / .12)) : Math.floor(tt * (clipN === 'walk' ? 9 : 5)) % n);
         const view = on ? [0, 1, 2, 7, 6][Math.floor(tt / 1.2) % 5] : 1;
-        g.drawImage(sh.img, (f % M.cols) * 96, (Math.floor(f / M.cols) * M.views + view) * 96, 96, 96, 0, 0, 96, 96); }); };
+        g.drawImage(sh0.img, (f % M0.cols) * 96, (Math.floor(f / M0.cols) * M0.views + view) * 96, 96, 96, 0, 0, 96, 96);
+        }); };
     draw();
     const done = () => { cancelAnimationFrame(raf); removeEventListener('keydown', key, true); box.remove(); G.uiLock--; sfx('open'); res(cards[sel].dataset.k); };
     const key = e => { if (['ArrowLeft', 'KeyA', 'ArrowRight', 'KeyD'].includes(e.code)) { sel = 1 - sel; mark(); sfx('cursor'); e.preventDefault(); e.stopPropagation(); }

@@ -1,0 +1,2572 @@
+{
+ "frames": {
+  "zombie-walker-idle-e-00": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-idle-e-01": {
+   "frame": {
+    "x": 224,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-idle-e-02": {
+   "frame": {
+    "x": 448,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-idle-e-03": {
+   "frame": {
+    "x": 672,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-walk-e-00": {
+   "frame": {
+    "x": 896,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-e-01": {
+   "frame": {
+    "x": 1120,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-e-02": {
+   "frame": {
+    "x": 1344,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-e-03": {
+   "frame": {
+    "x": 1568,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-e-04": {
+   "frame": {
+    "x": 1792,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-e-05": {
+   "frame": {
+    "x": 2016,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-e-06": {
+   "frame": {
+    "x": 2240,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-e-07": {
+   "frame": {
+    "x": 2464,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-idle-se-00": {
+   "frame": {
+    "x": 0,
+    "y": 176,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-idle-se-01": {
+   "frame": {
+    "x": 224,
+    "y": 176,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-idle-se-02": {
+   "frame": {
+    "x": 448,
+    "y": 176,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-idle-se-03": {
+   "frame": {
+    "x": 672,
+    "y": 176,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-walk-se-00": {
+   "frame": {
+    "x": 896,
+    "y": 176,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-se-01": {
+   "frame": {
+    "x": 1120,
+    "y": 176,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-se-02": {
+   "frame": {
+    "x": 1344,
+    "y": 176,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-se-03": {
+   "frame": {
+    "x": 1568,
+    "y": 176,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-se-04": {
+   "frame": {
+    "x": 1792,
+    "y": 176,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-se-05": {
+   "frame": {
+    "x": 2016,
+    "y": 176,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-se-06": {
+   "frame": {
+    "x": 2240,
+    "y": 176,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-se-07": {
+   "frame": {
+    "x": 2464,
+    "y": 176,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-idle-s-00": {
+   "frame": {
+    "x": 0,
+    "y": 352,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-idle-s-01": {
+   "frame": {
+    "x": 224,
+    "y": 352,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-idle-s-02": {
+   "frame": {
+    "x": 448,
+    "y": 352,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-idle-s-03": {
+   "frame": {
+    "x": 672,
+    "y": 352,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-walk-s-00": {
+   "frame": {
+    "x": 896,
+    "y": 352,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-s-01": {
+   "frame": {
+    "x": 1120,
+    "y": 352,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-s-02": {
+   "frame": {
+    "x": 1344,
+    "y": 352,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-s-03": {
+   "frame": {
+    "x": 1568,
+    "y": 352,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-s-04": {
+   "frame": {
+    "x": 1792,
+    "y": 352,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-s-05": {
+   "frame": {
+    "x": 2016,
+    "y": 352,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-s-06": {
+   "frame": {
+    "x": 2240,
+    "y": 352,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-s-07": {
+   "frame": {
+    "x": 2464,
+    "y": 352,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-idle-sw-00": {
+   "frame": {
+    "x": 0,
+    "y": 528,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-idle-sw-01": {
+   "frame": {
+    "x": 224,
+    "y": 528,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-idle-sw-02": {
+   "frame": {
+    "x": 448,
+    "y": 528,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-idle-sw-03": {
+   "frame": {
+    "x": 672,
+    "y": 528,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-walk-sw-00": {
+   "frame": {
+    "x": 896,
+    "y": 528,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-sw-01": {
+   "frame": {
+    "x": 1120,
+    "y": 528,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-sw-02": {
+   "frame": {
+    "x": 1344,
+    "y": 528,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-sw-03": {
+   "frame": {
+    "x": 1568,
+    "y": 528,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-sw-04": {
+   "frame": {
+    "x": 1792,
+    "y": 528,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-sw-05": {
+   "frame": {
+    "x": 2016,
+    "y": 528,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-sw-06": {
+   "frame": {
+    "x": 2240,
+    "y": 528,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-sw-07": {
+   "frame": {
+    "x": 2464,
+    "y": 528,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-idle-w-00": {
+   "frame": {
+    "x": 0,
+    "y": 704,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-idle-w-01": {
+   "frame": {
+    "x": 224,
+    "y": 704,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-idle-w-02": {
+   "frame": {
+    "x": 448,
+    "y": 704,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-idle-w-03": {
+   "frame": {
+    "x": 672,
+    "y": 704,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-walk-w-00": {
+   "frame": {
+    "x": 896,
+    "y": 704,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-w-01": {
+   "frame": {
+    "x": 1120,
+    "y": 704,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-w-02": {
+   "frame": {
+    "x": 1344,
+    "y": 704,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-w-03": {
+   "frame": {
+    "x": 1568,
+    "y": 704,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-w-04": {
+   "frame": {
+    "x": 1792,
+    "y": 704,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-w-05": {
+   "frame": {
+    "x": 2016,
+    "y": 704,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-w-06": {
+   "frame": {
+    "x": 2240,
+    "y": 704,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-w-07": {
+   "frame": {
+    "x": 2464,
+    "y": 704,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-idle-nw-00": {
+   "frame": {
+    "x": 0,
+    "y": 880,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-idle-nw-01": {
+   "frame": {
+    "x": 224,
+    "y": 880,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-idle-nw-02": {
+   "frame": {
+    "x": 448,
+    "y": 880,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-idle-nw-03": {
+   "frame": {
+    "x": 672,
+    "y": 880,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-walk-nw-00": {
+   "frame": {
+    "x": 896,
+    "y": 880,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-nw-01": {
+   "frame": {
+    "x": 1120,
+    "y": 880,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-nw-02": {
+   "frame": {
+    "x": 1344,
+    "y": 880,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-nw-03": {
+   "frame": {
+    "x": 1568,
+    "y": 880,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-nw-04": {
+   "frame": {
+    "x": 1792,
+    "y": 880,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-nw-05": {
+   "frame": {
+    "x": 2016,
+    "y": 880,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-nw-06": {
+   "frame": {
+    "x": 2240,
+    "y": 880,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-nw-07": {
+   "frame": {
+    "x": 2464,
+    "y": 880,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-idle-n-00": {
+   "frame": {
+    "x": 0,
+    "y": 1056,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-idle-n-01": {
+   "frame": {
+    "x": 224,
+    "y": 1056,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-idle-n-02": {
+   "frame": {
+    "x": 448,
+    "y": 1056,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-idle-n-03": {
+   "frame": {
+    "x": 672,
+    "y": 1056,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-walk-n-00": {
+   "frame": {
+    "x": 896,
+    "y": 1056,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-n-01": {
+   "frame": {
+    "x": 1120,
+    "y": 1056,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-n-02": {
+   "frame": {
+    "x": 1344,
+    "y": 1056,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-n-03": {
+   "frame": {
+    "x": 1568,
+    "y": 1056,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-n-04": {
+   "frame": {
+    "x": 1792,
+    "y": 1056,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-n-05": {
+   "frame": {
+    "x": 2016,
+    "y": 1056,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-n-06": {
+   "frame": {
+    "x": 2240,
+    "y": 1056,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-n-07": {
+   "frame": {
+    "x": 2464,
+    "y": 1056,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-idle-ne-00": {
+   "frame": {
+    "x": 0,
+    "y": 1232,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-idle-ne-01": {
+   "frame": {
+    "x": 224,
+    "y": 1232,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-idle-ne-02": {
+   "frame": {
+    "x": 448,
+    "y": 1232,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-idle-ne-03": {
+   "frame": {
+    "x": 672,
+    "y": 1232,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-walker-walk-ne-00": {
+   "frame": {
+    "x": 896,
+    "y": 1232,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-ne-01": {
+   "frame": {
+    "x": 1120,
+    "y": 1232,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-ne-02": {
+   "frame": {
+    "x": 1344,
+    "y": 1232,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-ne-03": {
+   "frame": {
+    "x": 1568,
+    "y": 1232,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-ne-04": {
+   "frame": {
+    "x": 1792,
+    "y": 1232,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-ne-05": {
+   "frame": {
+    "x": 2016,
+    "y": 1232,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-ne-06": {
+   "frame": {
+    "x": 2240,
+    "y": 1232,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-walker-walk-ne-07": {
+   "frame": {
+    "x": 2464,
+    "y": 1232,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  }
+ },
+ "animations": {
+  "idle-e": [
+   "zombie-walker-idle-e-00",
+   "zombie-walker-idle-e-01",
+   "zombie-walker-idle-e-02",
+   "zombie-walker-idle-e-03"
+  ],
+  "walk-e": [
+   "zombie-walker-walk-e-00",
+   "zombie-walker-walk-e-01",
+   "zombie-walker-walk-e-02",
+   "zombie-walker-walk-e-03",
+   "zombie-walker-walk-e-04",
+   "zombie-walker-walk-e-05",
+   "zombie-walker-walk-e-06",
+   "zombie-walker-walk-e-07"
+  ],
+  "idle-se": [
+   "zombie-walker-idle-se-00",
+   "zombie-walker-idle-se-01",
+   "zombie-walker-idle-se-02",
+   "zombie-walker-idle-se-03"
+  ],
+  "walk-se": [
+   "zombie-walker-walk-se-00",
+   "zombie-walker-walk-se-01",
+   "zombie-walker-walk-se-02",
+   "zombie-walker-walk-se-03",
+   "zombie-walker-walk-se-04",
+   "zombie-walker-walk-se-05",
+   "zombie-walker-walk-se-06",
+   "zombie-walker-walk-se-07"
+  ],
+  "idle-s": [
+   "zombie-walker-idle-s-00",
+   "zombie-walker-idle-s-01",
+   "zombie-walker-idle-s-02",
+   "zombie-walker-idle-s-03"
+  ],
+  "walk-s": [
+   "zombie-walker-walk-s-00",
+   "zombie-walker-walk-s-01",
+   "zombie-walker-walk-s-02",
+   "zombie-walker-walk-s-03",
+   "zombie-walker-walk-s-04",
+   "zombie-walker-walk-s-05",
+   "zombie-walker-walk-s-06",
+   "zombie-walker-walk-s-07"
+  ],
+  "idle-sw": [
+   "zombie-walker-idle-sw-00",
+   "zombie-walker-idle-sw-01",
+   "zombie-walker-idle-sw-02",
+   "zombie-walker-idle-sw-03"
+  ],
+  "walk-sw": [
+   "zombie-walker-walk-sw-00",
+   "zombie-walker-walk-sw-01",
+   "zombie-walker-walk-sw-02",
+   "zombie-walker-walk-sw-03",
+   "zombie-walker-walk-sw-04",
+   "zombie-walker-walk-sw-05",
+   "zombie-walker-walk-sw-06",
+   "zombie-walker-walk-sw-07"
+  ],
+  "idle-w": [
+   "zombie-walker-idle-w-00",
+   "zombie-walker-idle-w-01",
+   "zombie-walker-idle-w-02",
+   "zombie-walker-idle-w-03"
+  ],
+  "walk-w": [
+   "zombie-walker-walk-w-00",
+   "zombie-walker-walk-w-01",
+   "zombie-walker-walk-w-02",
+   "zombie-walker-walk-w-03",
+   "zombie-walker-walk-w-04",
+   "zombie-walker-walk-w-05",
+   "zombie-walker-walk-w-06",
+   "zombie-walker-walk-w-07"
+  ],
+  "idle-nw": [
+   "zombie-walker-idle-nw-00",
+   "zombie-walker-idle-nw-01",
+   "zombie-walker-idle-nw-02",
+   "zombie-walker-idle-nw-03"
+  ],
+  "walk-nw": [
+   "zombie-walker-walk-nw-00",
+   "zombie-walker-walk-nw-01",
+   "zombie-walker-walk-nw-02",
+   "zombie-walker-walk-nw-03",
+   "zombie-walker-walk-nw-04",
+   "zombie-walker-walk-nw-05",
+   "zombie-walker-walk-nw-06",
+   "zombie-walker-walk-nw-07"
+  ],
+  "idle-n": [
+   "zombie-walker-idle-n-00",
+   "zombie-walker-idle-n-01",
+   "zombie-walker-idle-n-02",
+   "zombie-walker-idle-n-03"
+  ],
+  "walk-n": [
+   "zombie-walker-walk-n-00",
+   "zombie-walker-walk-n-01",
+   "zombie-walker-walk-n-02",
+   "zombie-walker-walk-n-03",
+   "zombie-walker-walk-n-04",
+   "zombie-walker-walk-n-05",
+   "zombie-walker-walk-n-06",
+   "zombie-walker-walk-n-07"
+  ],
+  "idle-ne": [
+   "zombie-walker-idle-ne-00",
+   "zombie-walker-idle-ne-01",
+   "zombie-walker-idle-ne-02",
+   "zombie-walker-idle-ne-03"
+  ],
+  "walk-ne": [
+   "zombie-walker-walk-ne-00",
+   "zombie-walker-walk-ne-01",
+   "zombie-walker-walk-ne-02",
+   "zombie-walker-walk-ne-03",
+   "zombie-walker-walk-ne-04",
+   "zombie-walker-walk-ne-05",
+   "zombie-walker-walk-ne-06",
+   "zombie-walker-walk-ne-07"
+  ]
+ },
+ "meta": {
+  "app": "https://vinish.dev/",
+  "version": "1.0",
+  "image": "zombie-walker.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 2688,
+   "h": 1408
+  },
+  "scale": "1",
+  "vinish": {
+   "cell": [
+    224,
+    176
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "directions": [
+    "e",
+    "se",
+    "s",
+    "sw",
+    "w",
+    "nw",
+    "n",
+    "ne"
+   ],
+   "directionRule": "row d faces d x 45 degrees clockwise from east: e, se, s, sw, w, nw, n, ne",
+   "pixelsPerMetre": 64,
+   "cameraElevation": 50,
+   "fps": {
+    "idle": 4,
+    "walk": 10
+   }
+  }
+ }
+}

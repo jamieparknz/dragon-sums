@@ -1,0 +1,112 @@
+{
+ "tileSize": 128,
+ "sheets": {
+  "topdown": {
+   "image": "topdown.png",
+   "columns": 16,
+   "tiles": {
+    "grass": 0,
+    "grass-flowers": 1,
+    "grass-tuft": 2,
+    "grass-rock": 3,
+    "dirt": 4,
+    "dirt-stones": 5,
+    "sand": 6,
+    "paving": 7,
+    "wang-water-00": 16,
+    "wang-water-01": 17,
+    "wang-water-02": 18,
+    "wang-water-03": 19,
+    "wang-water-04": 20,
+    "wang-water-05": 21,
+    "wang-water-06": 22,
+    "wang-water-07": 23,
+    "wang-water-08": 24,
+    "wang-water-09": 25,
+    "wang-water-10": 26,
+    "wang-water-11": 27,
+    "wang-water-12": 28,
+    "wang-water-13": 29,
+    "wang-water-14": 30,
+    "wang-water-15": 31,
+    "wang-path-00": 32,
+    "wang-path-01": 33,
+    "wang-path-02": 34,
+    "wang-path-03": 35,
+    "wang-path-04": 36,
+    "wang-path-05": 37,
+    "wang-path-06": 38,
+    "wang-path-07": 39,
+    "wang-path-08": 40,
+    "wang-path-09": 41,
+    "wang-path-10": 42,
+    "wang-path-11": 43,
+    "wang-path-12": 44,
+    "wang-path-13": 45,
+    "wang-path-14": 46,
+    "wang-path-15": 47,
+    "road-h": 48,
+    "road-v": 49,
+    "road-cross": 50,
+    "road-corner-se": 51,
+    "road-corner-sw": 52,
+    "road-corner-ne": 53,
+    "road-corner-nw": 54,
+    "road-t-n": 55,
+    "road-t-s": 56,
+    "road-t-e": 57,
+    "road-t-w": 58,
+    "asphalt": 59
+   },
+   "wang": {
+    "rule": "corner Wang tiles: index = NW*1 + NE*2 + SW*4 + SE*8, where a corner is 1 when it is the second terrain",
+    "sets": {
+     "wang-water": {
+      "first": "Grass",
+      "second": "Water",
+      "tiles": {
+       "0": 16,
+       "1": 17,
+       "2": 18,
+       "3": 19,
+       "4": 20,
+       "5": 21,
+       "6": 22,
+       "7": 23,
+       "8": 24,
+       "9": 25,
+       "10": 26,
+       "11": 27,
+       "12": 28,
+       "13": 29,
+       "14": 30,
+       "15": 31
+      }
+     },
+     "wang-path": {
+      "first": "Grass",
+      "second": "Path",
+      "tiles": {
+       "0": 32,
+       "1": 33,
+       "2": 34,
+       "3": 35,
+       "4": 36,
+       "5": 37,
+       "6": 38,
+       "7": 39,
+       "8": 40,
+       "9": 41,
+       "10": 42,
+       "11": 43,
+       "12": 44,
+       "13": 45,
+       "14": 46,
+       "15": 47
+      }
+     }
+    }
+   }
+  }
+ }
+}

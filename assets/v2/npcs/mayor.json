@@ -1,0 +1,2572 @@
+{
+ "frames": {
+  "mayor-idle-e-00": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-idle-e-01": {
+   "frame": {
+    "x": 176,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-idle-e-02": {
+   "frame": {
+    "x": 352,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-idle-e-03": {
+   "frame": {
+    "x": 528,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-walk-e-00": {
+   "frame": {
+    "x": 704,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-e-01": {
+   "frame": {
+    "x": 880,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-e-02": {
+   "frame": {
+    "x": 1056,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-e-03": {
+   "frame": {
+    "x": 1232,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-e-04": {
+   "frame": {
+    "x": 1408,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-e-05": {
+   "frame": {
+    "x": 1584,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-e-06": {
+   "frame": {
+    "x": 1760,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-e-07": {
+   "frame": {
+    "x": 1936,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-idle-se-00": {
+   "frame": {
+    "x": 0,
+    "y": 144,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-idle-se-01": {
+   "frame": {
+    "x": 176,
+    "y": 144,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-idle-se-02": {
+   "frame": {
+    "x": 352,
+    "y": 144,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-idle-se-03": {
+   "frame": {
+    "x": 528,
+    "y": 144,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-walk-se-00": {
+   "frame": {
+    "x": 704,
+    "y": 144,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-se-01": {
+   "frame": {
+    "x": 880,
+    "y": 144,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-se-02": {
+   "frame": {
+    "x": 1056,
+    "y": 144,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-se-03": {
+   "frame": {
+    "x": 1232,
+    "y": 144,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-se-04": {
+   "frame": {
+    "x": 1408,
+    "y": 144,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-se-05": {
+   "frame": {
+    "x": 1584,
+    "y": 144,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-se-06": {
+   "frame": {
+    "x": 1760,
+    "y": 144,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-se-07": {
+   "frame": {
+    "x": 1936,
+    "y": 144,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-idle-s-00": {
+   "frame": {
+    "x": 0,
+    "y": 288,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-idle-s-01": {
+   "frame": {
+    "x": 176,
+    "y": 288,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-idle-s-02": {
+   "frame": {
+    "x": 352,
+    "y": 288,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-idle-s-03": {
+   "frame": {
+    "x": 528,
+    "y": 288,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-walk-s-00": {
+   "frame": {
+    "x": 704,
+    "y": 288,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-s-01": {
+   "frame": {
+    "x": 880,
+    "y": 288,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-s-02": {
+   "frame": {
+    "x": 1056,
+    "y": 288,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-s-03": {
+   "frame": {
+    "x": 1232,
+    "y": 288,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-s-04": {
+   "frame": {
+    "x": 1408,
+    "y": 288,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-s-05": {
+   "frame": {
+    "x": 1584,
+    "y": 288,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-s-06": {
+   "frame": {
+    "x": 1760,
+    "y": 288,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-s-07": {
+   "frame": {
+    "x": 1936,
+    "y": 288,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-idle-sw-00": {
+   "frame": {
+    "x": 0,
+    "y": 432,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-idle-sw-01": {
+   "frame": {
+    "x": 176,
+    "y": 432,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-idle-sw-02": {
+   "frame": {
+    "x": 352,
+    "y": 432,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-idle-sw-03": {
+   "frame": {
+    "x": 528,
+    "y": 432,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-walk-sw-00": {
+   "frame": {
+    "x": 704,
+    "y": 432,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-sw-01": {
+   "frame": {
+    "x": 880,
+    "y": 432,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-sw-02": {
+   "frame": {
+    "x": 1056,
+    "y": 432,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-sw-03": {
+   "frame": {
+    "x": 1232,
+    "y": 432,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-sw-04": {
+   "frame": {
+    "x": 1408,
+    "y": 432,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-sw-05": {
+   "frame": {
+    "x": 1584,
+    "y": 432,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-sw-06": {
+   "frame": {
+    "x": 1760,
+    "y": 432,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-sw-07": {
+   "frame": {
+    "x": 1936,
+    "y": 432,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-idle-w-00": {
+   "frame": {
+    "x": 0,
+    "y": 576,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-idle-w-01": {
+   "frame": {
+    "x": 176,
+    "y": 576,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-idle-w-02": {
+   "frame": {
+    "x": 352,
+    "y": 576,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-idle-w-03": {
+   "frame": {
+    "x": 528,
+    "y": 576,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-walk-w-00": {
+   "frame": {
+    "x": 704,
+    "y": 576,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-w-01": {
+   "frame": {
+    "x": 880,
+    "y": 576,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-w-02": {
+   "frame": {
+    "x": 1056,
+    "y": 576,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-w-03": {
+   "frame": {
+    "x": 1232,
+    "y": 576,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-w-04": {
+   "frame": {
+    "x": 1408,
+    "y": 576,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-w-05": {
+   "frame": {
+    "x": 1584,
+    "y": 576,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-w-06": {
+   "frame": {
+    "x": 1760,
+    "y": 576,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-w-07": {
+   "frame": {
+    "x": 1936,
+    "y": 576,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-idle-nw-00": {
+   "frame": {
+    "x": 0,
+    "y": 720,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-idle-nw-01": {
+   "frame": {
+    "x": 176,
+    "y": 720,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-idle-nw-02": {
+   "frame": {
+    "x": 352,
+    "y": 720,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-idle-nw-03": {
+   "frame": {
+    "x": 528,
+    "y": 720,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-walk-nw-00": {
+   "frame": {
+    "x": 704,
+    "y": 720,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-nw-01": {
+   "frame": {
+    "x": 880,
+    "y": 720,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-nw-02": {
+   "frame": {
+    "x": 1056,
+    "y": 720,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-nw-03": {
+   "frame": {
+    "x": 1232,
+    "y": 720,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-nw-04": {
+   "frame": {
+    "x": 1408,
+    "y": 720,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-nw-05": {
+   "frame": {
+    "x": 1584,
+    "y": 720,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-nw-06": {
+   "frame": {
+    "x": 1760,
+    "y": 720,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-nw-07": {
+   "frame": {
+    "x": 1936,
+    "y": 720,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-idle-n-00": {
+   "frame": {
+    "x": 0,
+    "y": 864,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-idle-n-01": {
+   "frame": {
+    "x": 176,
+    "y": 864,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-idle-n-02": {
+   "frame": {
+    "x": 352,
+    "y": 864,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-idle-n-03": {
+   "frame": {
+    "x": 528,
+    "y": 864,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-walk-n-00": {
+   "frame": {
+    "x": 704,
+    "y": 864,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-n-01": {
+   "frame": {
+    "x": 880,
+    "y": 864,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-n-02": {
+   "frame": {
+    "x": 1056,
+    "y": 864,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-n-03": {
+   "frame": {
+    "x": 1232,
+    "y": 864,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-n-04": {
+   "frame": {
+    "x": 1408,
+    "y": 864,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-n-05": {
+   "frame": {
+    "x": 1584,
+    "y": 864,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-n-06": {
+   "frame": {
+    "x": 1760,
+    "y": 864,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-n-07": {
+   "frame": {
+    "x": 1936,
+    "y": 864,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-idle-ne-00": {
+   "frame": {
+    "x": 0,
+    "y": 1008,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-idle-ne-01": {
+   "frame": {
+    "x": 176,
+    "y": 1008,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-idle-ne-02": {
+   "frame": {
+    "x": 352,
+    "y": 1008,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-idle-ne-03": {
+   "frame": {
+    "x": 528,
+    "y": 1008,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 250
+  },
+  "mayor-walk-ne-00": {
+   "frame": {
+    "x": 704,
+    "y": 1008,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-ne-01": {
+   "frame": {
+    "x": 880,
+    "y": 1008,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-ne-02": {
+   "frame": {
+    "x": 1056,
+    "y": 1008,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-ne-03": {
+   "frame": {
+    "x": 1232,
+    "y": 1008,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-ne-04": {
+   "frame": {
+    "x": 1408,
+    "y": 1008,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-ne-05": {
+   "frame": {
+    "x": 1584,
+    "y": 1008,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-ne-06": {
+   "frame": {
+    "x": 1760,
+    "y": 1008,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  },
+  "mayor-walk-ne-07": {
+   "frame": {
+    "x": 1936,
+    "y": 1008,
+    "w": 176,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "duration": 100
+  }
+ },
+ "animations": {
+  "idle-e": [
+   "mayor-idle-e-00",
+   "mayor-idle-e-01",
+   "mayor-idle-e-02",
+   "mayor-idle-e-03"
+  ],
+  "walk-e": [
+   "mayor-walk-e-00",
+   "mayor-walk-e-01",
+   "mayor-walk-e-02",
+   "mayor-walk-e-03",
+   "mayor-walk-e-04",
+   "mayor-walk-e-05",
+   "mayor-walk-e-06",
+   "mayor-walk-e-07"
+  ],
+  "idle-se": [
+   "mayor-idle-se-00",
+   "mayor-idle-se-01",
+   "mayor-idle-se-02",
+   "mayor-idle-se-03"
+  ],
+  "walk-se": [
+   "mayor-walk-se-00",
+   "mayor-walk-se-01",
+   "mayor-walk-se-02",
+   "mayor-walk-se-03",
+   "mayor-walk-se-04",
+   "mayor-walk-se-05",
+   "mayor-walk-se-06",
+   "mayor-walk-se-07"
+  ],
+  "idle-s": [
+   "mayor-idle-s-00",
+   "mayor-idle-s-01",
+   "mayor-idle-s-02",
+   "mayor-idle-s-03"
+  ],
+  "walk-s": [
+   "mayor-walk-s-00",
+   "mayor-walk-s-01",
+   "mayor-walk-s-02",
+   "mayor-walk-s-03",
+   "mayor-walk-s-04",
+   "mayor-walk-s-05",
+   "mayor-walk-s-06",
+   "mayor-walk-s-07"
+  ],
+  "idle-sw": [
+   "mayor-idle-sw-00",
+   "mayor-idle-sw-01",
+   "mayor-idle-sw-02",
+   "mayor-idle-sw-03"
+  ],
+  "walk-sw": [
+   "mayor-walk-sw-00",
+   "mayor-walk-sw-01",
+   "mayor-walk-sw-02",
+   "mayor-walk-sw-03",
+   "mayor-walk-sw-04",
+   "mayor-walk-sw-05",
+   "mayor-walk-sw-06",
+   "mayor-walk-sw-07"
+  ],
+  "idle-w": [
+   "mayor-idle-w-00",
+   "mayor-idle-w-01",
+   "mayor-idle-w-02",
+   "mayor-idle-w-03"
+  ],
+  "walk-w": [
+   "mayor-walk-w-00",
+   "mayor-walk-w-01",
+   "mayor-walk-w-02",
+   "mayor-walk-w-03",
+   "mayor-walk-w-04",
+   "mayor-walk-w-05",
+   "mayor-walk-w-06",
+   "mayor-walk-w-07"
+  ],
+  "idle-nw": [
+   "mayor-idle-nw-00",
+   "mayor-idle-nw-01",
+   "mayor-idle-nw-02",
+   "mayor-idle-nw-03"
+  ],
+  "walk-nw": [
+   "mayor-walk-nw-00",
+   "mayor-walk-nw-01",
+   "mayor-walk-nw-02",
+   "mayor-walk-nw-03",
+   "mayor-walk-nw-04",
+   "mayor-walk-nw-05",
+   "mayor-walk-nw-06",
+   "mayor-walk-nw-07"
+  ],
+  "idle-n": [
+   "mayor-idle-n-00",
+   "mayor-idle-n-01",
+   "mayor-idle-n-02",
+   "mayor-idle-n-03"
+  ],
+  "walk-n": [
+   "mayor-walk-n-00",
+   "mayor-walk-n-01",
+   "mayor-walk-n-02",
+   "mayor-walk-n-03",
+   "mayor-walk-n-04",
+   "mayor-walk-n-05",
+   "mayor-walk-n-06",
+   "mayor-walk-n-07"
+  ],
+  "idle-ne": [
+   "mayor-idle-ne-00",
+   "mayor-idle-ne-01",
+   "mayor-idle-ne-02",
+   "mayor-idle-ne-03"
+  ],
+  "walk-ne": [
+   "mayor-walk-ne-00",
+   "mayor-walk-ne-01",
+   "mayor-walk-ne-02",
+   "mayor-walk-ne-03",
+   "mayor-walk-ne-04",
+   "mayor-walk-ne-05",
+   "mayor-walk-ne-06",
+   "mayor-walk-ne-07"
+  ]
+ },
+ "meta": {
+  "app": "https://vinish.dev/",
+  "version": "1.0",
+  "image": "mayor.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 2112,
+   "h": 1152
+  },
+  "scale": "1",
+  "vinish": {
+   "cell": [
+    176,
+    144
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5833
+   },
+   "directions": [
+    "e",
+    "se",
+    "s",
+    "sw",
+    "w",
+    "nw",
+    "n",
+    "ne"
+   ],
+   "directionRule": "row d faces d x 45 degrees clockwise from east: e, se, s, sw, w, nw, n, ne",
+   "pixelsPerMetre": 64,
+   "cameraElevation": 50,
+   "fps": {
+    "idle": 4,
+    "walk": 10
+   }
+  }
+ }
+}

@@ -1,0 +1,2572 @@
+{
+ "frames": {
+  "black-knight-idle-e-00": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-idle-e-01": {
+   "frame": {
+    "x": 184,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-idle-e-02": {
+   "frame": {
+    "x": 368,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-idle-e-03": {
+   "frame": {
+    "x": 552,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-walk-e-00": {
+   "frame": {
+    "x": 736,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-e-01": {
+   "frame": {
+    "x": 920,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-e-02": {
+   "frame": {
+    "x": 1104,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-e-03": {
+   "frame": {
+    "x": 1288,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-e-04": {
+   "frame": {
+    "x": 1472,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-e-05": {
+   "frame": {
+    "x": 1656,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-e-06": {
+   "frame": {
+    "x": 1840,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-e-07": {
+   "frame": {
+    "x": 2024,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-idle-se-00": {
+   "frame": {
+    "x": 0,
+    "y": 144,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-idle-se-01": {
+   "frame": {
+    "x": 184,
+    "y": 144,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-idle-se-02": {
+   "frame": {
+    "x": 368,
+    "y": 144,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-idle-se-03": {
+   "frame": {
+    "x": 552,
+    "y": 144,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-walk-se-00": {
+   "frame": {
+    "x": 736,
+    "y": 144,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-se-01": {
+   "frame": {
+    "x": 920,
+    "y": 144,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-se-02": {
+   "frame": {
+    "x": 1104,
+    "y": 144,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-se-03": {
+   "frame": {
+    "x": 1288,
+    "y": 144,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-se-04": {
+   "frame": {
+    "x": 1472,
+    "y": 144,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-se-05": {
+   "frame": {
+    "x": 1656,
+    "y": 144,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-se-06": {
+   "frame": {
+    "x": 1840,
+    "y": 144,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-se-07": {
+   "frame": {
+    "x": 2024,
+    "y": 144,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-idle-s-00": {
+   "frame": {
+    "x": 0,
+    "y": 288,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-idle-s-01": {
+   "frame": {
+    "x": 184,
+    "y": 288,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-idle-s-02": {
+   "frame": {
+    "x": 368,
+    "y": 288,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-idle-s-03": {
+   "frame": {
+    "x": 552,
+    "y": 288,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-walk-s-00": {
+   "frame": {
+    "x": 736,
+    "y": 288,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-s-01": {
+   "frame": {
+    "x": 920,
+    "y": 288,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-s-02": {
+   "frame": {
+    "x": 1104,
+    "y": 288,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-s-03": {
+   "frame": {
+    "x": 1288,
+    "y": 288,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-s-04": {
+   "frame": {
+    "x": 1472,
+    "y": 288,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-s-05": {
+   "frame": {
+    "x": 1656,
+    "y": 288,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-s-06": {
+   "frame": {
+    "x": 1840,
+    "y": 288,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-s-07": {
+   "frame": {
+    "x": 2024,
+    "y": 288,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-idle-sw-00": {
+   "frame": {
+    "x": 0,
+    "y": 432,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-idle-sw-01": {
+   "frame": {
+    "x": 184,
+    "y": 432,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-idle-sw-02": {
+   "frame": {
+    "x": 368,
+    "y": 432,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-idle-sw-03": {
+   "frame": {
+    "x": 552,
+    "y": 432,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-walk-sw-00": {
+   "frame": {
+    "x": 736,
+    "y": 432,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-sw-01": {
+   "frame": {
+    "x": 920,
+    "y": 432,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-sw-02": {
+   "frame": {
+    "x": 1104,
+    "y": 432,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-sw-03": {
+   "frame": {
+    "x": 1288,
+    "y": 432,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-sw-04": {
+   "frame": {
+    "x": 1472,
+    "y": 432,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-sw-05": {
+   "frame": {
+    "x": 1656,
+    "y": 432,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-sw-06": {
+   "frame": {
+    "x": 1840,
+    "y": 432,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-sw-07": {
+   "frame": {
+    "x": 2024,
+    "y": 432,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-idle-w-00": {
+   "frame": {
+    "x": 0,
+    "y": 576,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-idle-w-01": {
+   "frame": {
+    "x": 184,
+    "y": 576,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-idle-w-02": {
+   "frame": {
+    "x": 368,
+    "y": 576,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-idle-w-03": {
+   "frame": {
+    "x": 552,
+    "y": 576,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-walk-w-00": {
+   "frame": {
+    "x": 736,
+    "y": 576,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-w-01": {
+   "frame": {
+    "x": 920,
+    "y": 576,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-w-02": {
+   "frame": {
+    "x": 1104,
+    "y": 576,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-w-03": {
+   "frame": {
+    "x": 1288,
+    "y": 576,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-w-04": {
+   "frame": {
+    "x": 1472,
+    "y": 576,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-w-05": {
+   "frame": {
+    "x": 1656,
+    "y": 576,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-w-06": {
+   "frame": {
+    "x": 1840,
+    "y": 576,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-w-07": {
+   "frame": {
+    "x": 2024,
+    "y": 576,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-idle-nw-00": {
+   "frame": {
+    "x": 0,
+    "y": 720,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-idle-nw-01": {
+   "frame": {
+    "x": 184,
+    "y": 720,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-idle-nw-02": {
+   "frame": {
+    "x": 368,
+    "y": 720,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-idle-nw-03": {
+   "frame": {
+    "x": 552,
+    "y": 720,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-walk-nw-00": {
+   "frame": {
+    "x": 736,
+    "y": 720,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-nw-01": {
+   "frame": {
+    "x": 920,
+    "y": 720,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-nw-02": {
+   "frame": {
+    "x": 1104,
+    "y": 720,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-nw-03": {
+   "frame": {
+    "x": 1288,
+    "y": 720,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-nw-04": {
+   "frame": {
+    "x": 1472,
+    "y": 720,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-nw-05": {
+   "frame": {
+    "x": 1656,
+    "y": 720,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-nw-06": {
+   "frame": {
+    "x": 1840,
+    "y": 720,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-nw-07": {
+   "frame": {
+    "x": 2024,
+    "y": 720,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-idle-n-00": {
+   "frame": {
+    "x": 0,
+    "y": 864,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-idle-n-01": {
+   "frame": {
+    "x": 184,
+    "y": 864,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-idle-n-02": {
+   "frame": {
+    "x": 368,
+    "y": 864,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-idle-n-03": {
+   "frame": {
+    "x": 552,
+    "y": 864,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-walk-n-00": {
+   "frame": {
+    "x": 736,
+    "y": 864,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-n-01": {
+   "frame": {
+    "x": 920,
+    "y": 864,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-n-02": {
+   "frame": {
+    "x": 1104,
+    "y": 864,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-n-03": {
+   "frame": {
+    "x": 1288,
+    "y": 864,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-n-04": {
+   "frame": {
+    "x": 1472,
+    "y": 864,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-n-05": {
+   "frame": {
+    "x": 1656,
+    "y": 864,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-n-06": {
+   "frame": {
+    "x": 1840,
+    "y": 864,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-n-07": {
+   "frame": {
+    "x": 2024,
+    "y": 864,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-idle-ne-00": {
+   "frame": {
+    "x": 0,
+    "y": 1008,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-idle-ne-01": {
+   "frame": {
+    "x": 184,
+    "y": 1008,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-idle-ne-02": {
+   "frame": {
+    "x": 368,
+    "y": 1008,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-idle-ne-03": {
+   "frame": {
+    "x": 552,
+    "y": 1008,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 250
+  },
+  "black-knight-walk-ne-00": {
+   "frame": {
+    "x": 736,
+    "y": 1008,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-ne-01": {
+   "frame": {
+    "x": 920,
+    "y": 1008,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-ne-02": {
+   "frame": {
+    "x": 1104,
+    "y": 1008,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-ne-03": {
+   "frame": {
+    "x": 1288,
+    "y": 1008,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-ne-04": {
+   "frame": {
+    "x": 1472,
+    "y": 1008,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-ne-05": {
+   "frame": {
+    "x": 1656,
+    "y": 1008,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-ne-06": {
+   "frame": {
+    "x": 1840,
+    "y": 1008,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  },
+  "black-knight-walk-ne-07": {
+   "frame": {
+    "x": 2024,
+    "y": 1008,
+    "w": 184,
+    "h": 144
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 144
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 144
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "duration": 100
+  }
+ },
+ "animations": {
+  "idle-e": [
+   "black-knight-idle-e-00",
+   "black-knight-idle-e-01",
+   "black-knight-idle-e-02",
+   "black-knight-idle-e-03"
+  ],
+  "walk-e": [
+   "black-knight-walk-e-00",
+   "black-knight-walk-e-01",
+   "black-knight-walk-e-02",
+   "black-knight-walk-e-03",
+   "black-knight-walk-e-04",
+   "black-knight-walk-e-05",
+   "black-knight-walk-e-06",
+   "black-knight-walk-e-07"
+  ],
+  "idle-se": [
+   "black-knight-idle-se-00",
+   "black-knight-idle-se-01",
+   "black-knight-idle-se-02",
+   "black-knight-idle-se-03"
+  ],
+  "walk-se": [
+   "black-knight-walk-se-00",
+   "black-knight-walk-se-01",
+   "black-knight-walk-se-02",
+   "black-knight-walk-se-03",
+   "black-knight-walk-se-04",
+   "black-knight-walk-se-05",
+   "black-knight-walk-se-06",
+   "black-knight-walk-se-07"
+  ],
+  "idle-s": [
+   "black-knight-idle-s-00",
+   "black-knight-idle-s-01",
+   "black-knight-idle-s-02",
+   "black-knight-idle-s-03"
+  ],
+  "walk-s": [
+   "black-knight-walk-s-00",
+   "black-knight-walk-s-01",
+   "black-knight-walk-s-02",
+   "black-knight-walk-s-03",
+   "black-knight-walk-s-04",
+   "black-knight-walk-s-05",
+   "black-knight-walk-s-06",
+   "black-knight-walk-s-07"
+  ],
+  "idle-sw": [
+   "black-knight-idle-sw-00",
+   "black-knight-idle-sw-01",
+   "black-knight-idle-sw-02",
+   "black-knight-idle-sw-03"
+  ],
+  "walk-sw": [
+   "black-knight-walk-sw-00",
+   "black-knight-walk-sw-01",
+   "black-knight-walk-sw-02",
+   "black-knight-walk-sw-03",
+   "black-knight-walk-sw-04",
+   "black-knight-walk-sw-05",
+   "black-knight-walk-sw-06",
+   "black-knight-walk-sw-07"
+  ],
+  "idle-w": [
+   "black-knight-idle-w-00",
+   "black-knight-idle-w-01",
+   "black-knight-idle-w-02",
+   "black-knight-idle-w-03"
+  ],
+  "walk-w": [
+   "black-knight-walk-w-00",
+   "black-knight-walk-w-01",
+   "black-knight-walk-w-02",
+   "black-knight-walk-w-03",
+   "black-knight-walk-w-04",
+   "black-knight-walk-w-05",
+   "black-knight-walk-w-06",
+   "black-knight-walk-w-07"
+  ],
+  "idle-nw": [
+   "black-knight-idle-nw-00",
+   "black-knight-idle-nw-01",
+   "black-knight-idle-nw-02",
+   "black-knight-idle-nw-03"
+  ],
+  "walk-nw": [
+   "black-knight-walk-nw-00",
+   "black-knight-walk-nw-01",
+   "black-knight-walk-nw-02",
+   "black-knight-walk-nw-03",
+   "black-knight-walk-nw-04",
+   "black-knight-walk-nw-05",
+   "black-knight-walk-nw-06",
+   "black-knight-walk-nw-07"
+  ],
+  "idle-n": [
+   "black-knight-idle-n-00",
+   "black-knight-idle-n-01",
+   "black-knight-idle-n-02",
+   "black-knight-idle-n-03"
+  ],
+  "walk-n": [
+   "black-knight-walk-n-00",
+   "black-knight-walk-n-01",
+   "black-knight-walk-n-02",
+   "black-knight-walk-n-03",
+   "black-knight-walk-n-04",
+   "black-knight-walk-n-05",
+   "black-knight-walk-n-06",
+   "black-knight-walk-n-07"
+  ],
+  "idle-ne": [
+   "black-knight-idle-ne-00",
+   "black-knight-idle-ne-01",
+   "black-knight-idle-ne-02",
+   "black-knight-idle-ne-03"
+  ],
+  "walk-ne": [
+   "black-knight-walk-ne-00",
+   "black-knight-walk-ne-01",
+   "black-knight-walk-ne-02",
+   "black-knight-walk-ne-03",
+   "black-knight-walk-ne-04",
+   "black-knight-walk-ne-05",
+   "black-knight-walk-ne-06",
+   "black-knight-walk-ne-07"
+  ]
+ },
+ "meta": {
+  "app": "https://vinish.dev/",
+  "version": "1.0",
+  "image": "black-knight.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 2208,
+   "h": 1152
+  },
+  "scale": "1",
+  "vinish": {
+   "cell": [
+    184,
+    144
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.6111
+   },
+   "directions": [
+    "e",
+    "se",
+    "s",
+    "sw",
+    "w",
+    "nw",
+    "n",
+    "ne"
+   ],
+   "directionRule": "row d faces d x 45 degrees clockwise from east: e, se, s, sw, w, nw, n, ne",
+   "pixelsPerMetre": 64,
+   "cameraElevation": 50,
+   "fps": {
+    "idle": 4,
+    "walk": 10
+   }
+  }
+ }
+}

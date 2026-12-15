@@ -1,0 +1,2572 @@
+{
+ "frames": {
+  "zombie-nurse-idle-e-00": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-idle-e-01": {
+   "frame": {
+    "x": 224,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-idle-e-02": {
+   "frame": {
+    "x": 448,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-idle-e-03": {
+   "frame": {
+    "x": 672,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-walk-e-00": {
+   "frame": {
+    "x": 896,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-e-01": {
+   "frame": {
+    "x": 1120,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-e-02": {
+   "frame": {
+    "x": 1344,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-e-03": {
+   "frame": {
+    "x": 1568,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-e-04": {
+   "frame": {
+    "x": 1792,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-e-05": {
+   "frame": {
+    "x": 2016,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-e-06": {
+   "frame": {
+    "x": 2240,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-e-07": {
+   "frame": {
+    "x": 2464,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-idle-se-00": {
+   "frame": {
+    "x": 0,
+    "y": 176,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-idle-se-01": {
+   "frame": {
+    "x": 224,
+    "y": 176,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-idle-se-02": {
+   "frame": {
+    "x": 448,
+    "y": 176,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-idle-se-03": {
+   "frame": {
+    "x": 672,
+    "y": 176,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-walk-se-00": {
+   "frame": {
+    "x": 896,
+    "y": 176,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-se-01": {
+   "frame": {
+    "x": 1120,
+    "y": 176,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-se-02": {
+   "frame": {
+    "x": 1344,
+    "y": 176,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-se-03": {
+   "frame": {
+    "x": 1568,
+    "y": 176,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-se-04": {
+   "frame": {
+    "x": 1792,
+    "y": 176,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-se-05": {
+   "frame": {
+    "x": 2016,
+    "y": 176,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-se-06": {
+   "frame": {
+    "x": 2240,
+    "y": 176,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-se-07": {
+   "frame": {
+    "x": 2464,
+    "y": 176,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-idle-s-00": {
+   "frame": {
+    "x": 0,
+    "y": 352,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-idle-s-01": {
+   "frame": {
+    "x": 224,
+    "y": 352,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-idle-s-02": {
+   "frame": {
+    "x": 448,
+    "y": 352,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-idle-s-03": {
+   "frame": {
+    "x": 672,
+    "y": 352,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-walk-s-00": {
+   "frame": {
+    "x": 896,
+    "y": 352,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-s-01": {
+   "frame": {
+    "x": 1120,
+    "y": 352,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-s-02": {
+   "frame": {
+    "x": 1344,
+    "y": 352,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-s-03": {
+   "frame": {
+    "x": 1568,
+    "y": 352,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-s-04": {
+   "frame": {
+    "x": 1792,
+    "y": 352,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-s-05": {
+   "frame": {
+    "x": 2016,
+    "y": 352,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-s-06": {
+   "frame": {
+    "x": 2240,
+    "y": 352,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-s-07": {
+   "frame": {
+    "x": 2464,
+    "y": 352,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-idle-sw-00": {
+   "frame": {
+    "x": 0,
+    "y": 528,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-idle-sw-01": {
+   "frame": {
+    "x": 224,
+    "y": 528,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-idle-sw-02": {
+   "frame": {
+    "x": 448,
+    "y": 528,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-idle-sw-03": {
+   "frame": {
+    "x": 672,
+    "y": 528,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-walk-sw-00": {
+   "frame": {
+    "x": 896,
+    "y": 528,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-sw-01": {
+   "frame": {
+    "x": 1120,
+    "y": 528,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-sw-02": {
+   "frame": {
+    "x": 1344,
+    "y": 528,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-sw-03": {
+   "frame": {
+    "x": 1568,
+    "y": 528,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-sw-04": {
+   "frame": {
+    "x": 1792,
+    "y": 528,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-sw-05": {
+   "frame": {
+    "x": 2016,
+    "y": 528,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-sw-06": {
+   "frame": {
+    "x": 2240,
+    "y": 528,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-sw-07": {
+   "frame": {
+    "x": 2464,
+    "y": 528,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-idle-w-00": {
+   "frame": {
+    "x": 0,
+    "y": 704,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-idle-w-01": {
+   "frame": {
+    "x": 224,
+    "y": 704,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-idle-w-02": {
+   "frame": {
+    "x": 448,
+    "y": 704,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-idle-w-03": {
+   "frame": {
+    "x": 672,
+    "y": 704,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-walk-w-00": {
+   "frame": {
+    "x": 896,
+    "y": 704,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-w-01": {
+   "frame": {
+    "x": 1120,
+    "y": 704,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-w-02": {
+   "frame": {
+    "x": 1344,
+    "y": 704,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-w-03": {
+   "frame": {
+    "x": 1568,
+    "y": 704,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-w-04": {
+   "frame": {
+    "x": 1792,
+    "y": 704,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-w-05": {
+   "frame": {
+    "x": 2016,
+    "y": 704,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-w-06": {
+   "frame": {
+    "x": 2240,
+    "y": 704,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-w-07": {
+   "frame": {
+    "x": 2464,
+    "y": 704,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-idle-nw-00": {
+   "frame": {
+    "x": 0,
+    "y": 880,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-idle-nw-01": {
+   "frame": {
+    "x": 224,
+    "y": 880,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-idle-nw-02": {
+   "frame": {
+    "x": 448,
+    "y": 880,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-idle-nw-03": {
+   "frame": {
+    "x": 672,
+    "y": 880,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-walk-nw-00": {
+   "frame": {
+    "x": 896,
+    "y": 880,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-nw-01": {
+   "frame": {
+    "x": 1120,
+    "y": 880,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-nw-02": {
+   "frame": {
+    "x": 1344,
+    "y": 880,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-nw-03": {
+   "frame": {
+    "x": 1568,
+    "y": 880,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-nw-04": {
+   "frame": {
+    "x": 1792,
+    "y": 880,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-nw-05": {
+   "frame": {
+    "x": 2016,
+    "y": 880,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-nw-06": {
+   "frame": {
+    "x": 2240,
+    "y": 880,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-nw-07": {
+   "frame": {
+    "x": 2464,
+    "y": 880,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-idle-n-00": {
+   "frame": {
+    "x": 0,
+    "y": 1056,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-idle-n-01": {
+   "frame": {
+    "x": 224,
+    "y": 1056,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-idle-n-02": {
+   "frame": {
+    "x": 448,
+    "y": 1056,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-idle-n-03": {
+   "frame": {
+    "x": 672,
+    "y": 1056,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-walk-n-00": {
+   "frame": {
+    "x": 896,
+    "y": 1056,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-n-01": {
+   "frame": {
+    "x": 1120,
+    "y": 1056,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-n-02": {
+   "frame": {
+    "x": 1344,
+    "y": 1056,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-n-03": {
+   "frame": {
+    "x": 1568,
+    "y": 1056,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-n-04": {
+   "frame": {
+    "x": 1792,
+    "y": 1056,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-n-05": {
+   "frame": {
+    "x": 2016,
+    "y": 1056,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-n-06": {
+   "frame": {
+    "x": 2240,
+    "y": 1056,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-n-07": {
+   "frame": {
+    "x": 2464,
+    "y": 1056,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-idle-ne-00": {
+   "frame": {
+    "x": 0,
+    "y": 1232,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-idle-ne-01": {
+   "frame": {
+    "x": 224,
+    "y": 1232,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-idle-ne-02": {
+   "frame": {
+    "x": 448,
+    "y": 1232,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-idle-ne-03": {
+   "frame": {
+    "x": 672,
+    "y": 1232,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 250
+  },
+  "zombie-nurse-walk-ne-00": {
+   "frame": {
+    "x": 896,
+    "y": 1232,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-ne-01": {
+   "frame": {
+    "x": 1120,
+    "y": 1232,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-ne-02": {
+   "frame": {
+    "x": 1344,
+    "y": 1232,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-ne-03": {
+   "frame": {
+    "x": 1568,
+    "y": 1232,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-ne-04": {
+   "frame": {
+    "x": 1792,
+    "y": 1232,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-ne-05": {
+   "frame": {
+    "x": 2016,
+    "y": 1232,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-ne-06": {
+   "frame": {
+    "x": 2240,
+    "y": 1232,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  },
+  "zombie-nurse-walk-ne-07": {
+   "frame": {
+    "x": 2464,
+    "y": 1232,
+    "w": 224,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 224,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 224,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "duration": 100
+  }
+ },
+ "animations": {
+  "idle-e": [
+   "zombie-nurse-idle-e-00",
+   "zombie-nurse-idle-e-01",
+   "zombie-nurse-idle-e-02",
+   "zombie-nurse-idle-e-03"
+  ],
+  "walk-e": [
+   "zombie-nurse-walk-e-00",
+   "zombie-nurse-walk-e-01",
+   "zombie-nurse-walk-e-02",
+   "zombie-nurse-walk-e-03",
+   "zombie-nurse-walk-e-04",
+   "zombie-nurse-walk-e-05",
+   "zombie-nurse-walk-e-06",
+   "zombie-nurse-walk-e-07"
+  ],
+  "idle-se": [
+   "zombie-nurse-idle-se-00",
+   "zombie-nurse-idle-se-01",
+   "zombie-nurse-idle-se-02",
+   "zombie-nurse-idle-se-03"
+  ],
+  "walk-se": [
+   "zombie-nurse-walk-se-00",
+   "zombie-nurse-walk-se-01",
+   "zombie-nurse-walk-se-02",
+   "zombie-nurse-walk-se-03",
+   "zombie-nurse-walk-se-04",
+   "zombie-nurse-walk-se-05",
+   "zombie-nurse-walk-se-06",
+   "zombie-nurse-walk-se-07"
+  ],
+  "idle-s": [
+   "zombie-nurse-idle-s-00",
+   "zombie-nurse-idle-s-01",
+   "zombie-nurse-idle-s-02",
+   "zombie-nurse-idle-s-03"
+  ],
+  "walk-s": [
+   "zombie-nurse-walk-s-00",
+   "zombie-nurse-walk-s-01",
+   "zombie-nurse-walk-s-02",
+   "zombie-nurse-walk-s-03",
+   "zombie-nurse-walk-s-04",
+   "zombie-nurse-walk-s-05",
+   "zombie-nurse-walk-s-06",
+   "zombie-nurse-walk-s-07"
+  ],
+  "idle-sw": [
+   "zombie-nurse-idle-sw-00",
+   "zombie-nurse-idle-sw-01",
+   "zombie-nurse-idle-sw-02",
+   "zombie-nurse-idle-sw-03"
+  ],
+  "walk-sw": [
+   "zombie-nurse-walk-sw-00",
+   "zombie-nurse-walk-sw-01",
+   "zombie-nurse-walk-sw-02",
+   "zombie-nurse-walk-sw-03",
+   "zombie-nurse-walk-sw-04",
+   "zombie-nurse-walk-sw-05",
+   "zombie-nurse-walk-sw-06",
+   "zombie-nurse-walk-sw-07"
+  ],
+  "idle-w": [
+   "zombie-nurse-idle-w-00",
+   "zombie-nurse-idle-w-01",
+   "zombie-nurse-idle-w-02",
+   "zombie-nurse-idle-w-03"
+  ],
+  "walk-w": [
+   "zombie-nurse-walk-w-00",
+   "zombie-nurse-walk-w-01",
+   "zombie-nurse-walk-w-02",
+   "zombie-nurse-walk-w-03",
+   "zombie-nurse-walk-w-04",
+   "zombie-nurse-walk-w-05",
+   "zombie-nurse-walk-w-06",
+   "zombie-nurse-walk-w-07"
+  ],
+  "idle-nw": [
+   "zombie-nurse-idle-nw-00",
+   "zombie-nurse-idle-nw-01",
+   "zombie-nurse-idle-nw-02",
+   "zombie-nurse-idle-nw-03"
+  ],
+  "walk-nw": [
+   "zombie-nurse-walk-nw-00",
+   "zombie-nurse-walk-nw-01",
+   "zombie-nurse-walk-nw-02",
+   "zombie-nurse-walk-nw-03",
+   "zombie-nurse-walk-nw-04",
+   "zombie-nurse-walk-nw-05",
+   "zombie-nurse-walk-nw-06",
+   "zombie-nurse-walk-nw-07"
+  ],
+  "idle-n": [
+   "zombie-nurse-idle-n-00",
+   "zombie-nurse-idle-n-01",
+   "zombie-nurse-idle-n-02",
+   "zombie-nurse-idle-n-03"
+  ],
+  "walk-n": [
+   "zombie-nurse-walk-n-00",
+   "zombie-nurse-walk-n-01",
+   "zombie-nurse-walk-n-02",
+   "zombie-nurse-walk-n-03",
+   "zombie-nurse-walk-n-04",
+   "zombie-nurse-walk-n-05",
+   "zombie-nurse-walk-n-06",
+   "zombie-nurse-walk-n-07"
+  ],
+  "idle-ne": [
+   "zombie-nurse-idle-ne-00",
+   "zombie-nurse-idle-ne-01",
+   "zombie-nurse-idle-ne-02",
+   "zombie-nurse-idle-ne-03"
+  ],
+  "walk-ne": [
+   "zombie-nurse-walk-ne-00",
+   "zombie-nurse-walk-ne-01",
+   "zombie-nurse-walk-ne-02",
+   "zombie-nurse-walk-ne-03",
+   "zombie-nurse-walk-ne-04",
+   "zombie-nurse-walk-ne-05",
+   "zombie-nurse-walk-ne-06",
+   "zombie-nurse-walk-ne-07"
+  ]
+ },
+ "meta": {
+  "app": "https://vinish.dev/",
+  "version": "1.0",
+  "image": "zombie-nurse.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 2688,
+   "h": 1408
+  },
+  "scale": "1",
+  "vinish": {
+   "cell": [
+    224,
+    176
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.608
+   },
+   "directions": [
+    "e",
+    "se",
+    "s",
+    "sw",
+    "w",
+    "nw",
+    "n",
+    "ne"
+   ],
+   "directionRule": "row d faces d x 45 degrees clockwise from east: e, se, s, sw, w, nw, n, ne",
+   "pixelsPerMetre": 64,
+   "cameraElevation": 50,
+   "fps": {
+    "idle": 4,
+    "walk": 10
+   }
+  }
+ }
+}
