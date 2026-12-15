@@ -156,3 +156,8 @@ body:has(#heroSel:not(.hidden)) #dialog{display:none!important}
   #heroSel .hcard{height:100%}
 }
 @media (min-width:521px){#titleMenu button{min-height:40px;font-size:18px}}
+
+/* phones: keep the objective visible in a compact strip under the HUD */
+@media (pointer:coarse){
+  #goal{display:block;top:calc(118px + var(--st))!important;left:calc(10px + var(--sl))!important;right:calc(10px + var(--sr))!important;width:auto!important;max-width:none!important;font-size:13px!important;line-height:1.3;padding:6px 10px!important}
+}
