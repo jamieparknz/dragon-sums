@@ -130,7 +130,7 @@ body:has(#dialog:not(.hidden)) #pad,body:has(#dialog:not(.hidden)) #joy,body:has
 #heroSel .hs-title{font-size:18px}}
 
 /* v15 UI pass: overlays own the screen; touch targets and narrow layouts stay clean */
-#heroSel .hs-row{align-items:stretch;height:auto}
+#heroSel .hs-row{align-items:stretch;height:auto;flex:0 0 auto}
 #heroSel .hcard{height:100%;min-height:0;align-self:stretch}
 body:has(#dialog:not(.hidden)) #hud,
 body:has(#dialog:not(.hidden)) #hotbar,
