@@ -14,6 +14,13 @@ import * as FF from './ff.js';
 
 const $ = id => document.getElementById(id), CLANS = window.CLANS, Q = window.Q;
 const params = new URLSearchParams(location.search);
+const VIEW2D = !params.has('view3d');
+const cv2d = $('c2d');
+const g2 = cv2d ? cv2d.getContext('2d') : null;
+const cam2 = { x: 0, z: 0, scale: 30 };
+let VW = 0, VH = 0, DPR = 1, resized2D = false;
+const TILE2D = {};
+const SLASH2 = [];
 const TEST = params.has('test');
 const MOBILE = /Android|iPhone|iPad|Mobile/.test(navigator.userAgent) || matchMedia('(pointer:coarse)').matches;
 const LOW = params.has('low') || MOBILE;
@@ -445,10 +452,10 @@ function spriteMesh(sh, ppu = PPU, light = 0.3, pad = 2) {
   const geo = new THREE.PlaneGeometry(sh.fw / ppu, sh.fh / ppu); geo.translate(0, sh.fh / (2 * ppu) - pad / ppu, 0);
   const m = new THREE.Mesh(geo, patch(new THREE.MeshLambertMaterial({ map: tex, alphaTest: 0.5, side: THREE.DoubleSide, emissive: 0xffffff, emissiveMap: tex, emissiveIntensity: light })));
   m.castShadow = true; m.customDepthMaterial = new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking, map: tex, alphaTest: 0.5 });
-  m.userData.sheet = sh; return m;
+  m.userData.sheet = sh; m.userData.ppu = ppu; return m;
 }
 function setFrame(m, col, row, flip = false) { const sh = m.userData.sheet, t = m.material.map;
-  t.repeat.x = (flip ? -1 : 1) / sh.cols; t.offset.x = (col + (flip ? 1 : 0)) / sh.cols; t.offset.y = 1 - (row + 1) / sh.rows; }
+  t.repeat.x = (flip ? -1 : 1) / sh.cols; t.offset.x = (col + (flip ? 1 : 0)) / sh.cols; t.offset.y = 1 - (row + 1) / sh.rows; m.userData.frame = { col, row, flip, cols: sh.cols, rows: sh.rows, fw: sh.fw, fh: sh.fh }; }
 function artMesh(img, h) { // AI-generated art as a billboard (monsters), nearest-filtered
   const tex = ntex(new THREE.Texture(img)); tex.wrapS = THREE.RepeatWrapping; const w = h * img.width / img.height;
   const geo = new THREE.PlaneGeometry(w, h); geo.translate(0, h / 2 - .05, 0);
@@ -515,7 +522,8 @@ function setupPost() {
 function resize() { const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h;
   const small = Math.min(w, h) < 520; CAM.dist = w < h ? (small ? 22 : 24) : (small ? 21 : 24); // v12: hero ~1/6 of screen height (reference framing) camera.updateProjectionMatrix(); // small screens: zoom in a bit
   document.body.classList.toggle('portrait', w < h); document.body.classList.toggle('smallscr', small);
-  if (composer) { composer.setSize(w, h); const pr = renderer.getPixelRatio(); for (const [hp, vp, k] of tilts) { hp.uniforms.h.value = 1.5 * k / (w * pr); vp.uniforms.v.value = 1.5 * k / (h * pr); } } }
+  if (composer) { composer.setSize(w, h); const pr = renderer.getPixelRatio(); for (const [hp, vp, k] of tilts) { hp.uniforms.h.value = 1.5 * k / (w * pr); vp.uniforms.v.value = 1.5 * k / (h * pr); } }
+  if (VIEW2D) resize2D(); }
 addEventListener('resize', resize);
 
 // ---------- input ----------
@@ -647,13 +655,17 @@ function slashVFX(big = false) { // v12: thin pale-cyan crescent smear, ~1.35x s
   const mat = new THREE.MeshBasicMaterial({ color: big ? 0xbff6ff : 0x9eeaff, transparent: true, opacity: .75, depthWrite: false, side: THREE.DoubleSide, fog: false });
   const m = new THREE.Mesh(geo, mat); m.renderOrder = -1; m.position.set(H.x, (H.y || 0) + .55, H.z); m.rotation.y = ang; m.rotateX(-.18); scene.add(m);
   slashes.push({ m, life: .12, max: .12 });
+  SLASH2.push({ ang, R, W, life: .12, max: .12 });
 }
 const sparks = []; let sparkTex;
 function burst(x, y, z, n, col = 0xffffff, sp = 4) { if (!sparkTex) sparkTex = ntex(cv(5, 5, g => { px(g, '#fff', 2, 0, 1, 5); px(g, '#fff', 0, 2, 5, 1); }));
   for (let i = 0; i < n; i++) { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: sparkTex, color: col, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false })); s.position.set(x, y, z); s.scale.setScalar(.25);
     const a = Math.random() * 6.28, v = sp * (.4 + Math.random()); s.userData = { vx: Math.cos(a) * v, vy: 1 + Math.random() * sp * .8, vz: Math.sin(a) * v, life: .5 + Math.random() * .4 }; scene.add(s); sparks.push(s); } }
-function dmgNum(x, y, z, text, cls = '') { const v = new THREE.Vector3(x, y, z).project(camera); const d = document.createElement('div'); d.className = 'dnum ' + cls; d.textContent = text;
-  d.style.left = (v.x * .5 + .5) * innerWidth + 'px'; d.style.top = (-v.y * .5 + .5) * innerHeight + 'px'; $('dmgLayer').append(d); setTimeout(() => d.remove(), 850); }
+function dmgNum(x, y, z, text, cls = '') { let sx, sy;
+  if (VIEW2D) { const p = worldToScreen(x, y, z); sx = p[0]; sy = p[1]; }
+  else { const v = new THREE.Vector3(x, y, z).project(camera); sx = (v.x * .5 + .5) * innerWidth; sy = (-v.y * .5 + .5) * innerHeight; }
+  const d = document.createElement('div'); d.className = 'dnum ' + cls; d.textContent = text;
+  d.style.left = sx + 'px'; d.style.top = sy + 'px'; $('dmgLayer').append(d); setTimeout(() => d.remove(), 850); }
 function attack() {
   if (H.state === 'roll' || H.state === 'hurt') return;
   if (H.state === 'slash') { if (H.st < .2) { H.queued = true; } return; } // buffer the next combo hit
@@ -691,8 +703,10 @@ function askBubble(anchor, tag, skill) { // returns Promise<boolean>
     G.answerQ = correct => pick(correct ? q.a : q.options.find(o => o !== q.a)); // test hook
   });
 }
-function placeBubble() { if (!G.question) return; const a = G.question.anchor; const v = new THREE.Vector3(a.x, a.y || 2.6, a.z).project(camera); const el = $('qb');
-  const hw = Math.min(el.offsetWidth / 2 + 8, innerWidth / 2); el.style.left = clamp((v.x * .5 + .5) * innerWidth, hw, innerWidth - hw) + 'px'; el.style.top = clamp((-v.y * .5 + .5) * innerHeight, el.offsetHeight + 70, innerHeight - 8) + 'px'; }
+function placeBubble() { if (!G.question) return; const a = G.question.anchor; const el = $('qb'); let left, top;
+  if (VIEW2D) { const p = worldToScreen(a.x, a.y || 2.6, a.z); left = p[0]; top = p[1]; }
+  else { const v = new THREE.Vector3(a.x, a.y || 2.6, a.z).project(camera); left = (v.x * .5 + .5) * innerWidth; top = (-v.y * .5 + .5) * innerHeight; }
+  const hw = Math.min(el.offsetWidth / 2 + 8, innerWidth / 2); el.style.left = clamp(left, hw, innerWidth - hw) + 'px'; el.style.top = clamp(top, el.offsetHeight + 70, innerHeight - 8) + 'px'; }
 async function openQuestion(m) {
   if (G.question || m.dead) return; m.state = 'stun'; m.t = -99; // hold still
   const ok = await askBubble({ get x() { return m.x; }, get z() { return m.z; }, y: 2.4, mon: m }, 'Maths shield · ' + (SKILL[m.kind] || m.kind), SKILL[m.kind] || m.kind);
@@ -863,7 +877,7 @@ function lifeUpdate(dt, t) {
 
 // ---------- main loop ----------
 const clock = new THREE.Clock(); const camT = new THREE.Vector3(), camC = new THREE.Vector3(); let fpsAcc = 0, fpsN = 0;
-function snapCam() { camC.set(H.x, 0, H.z); }
+function snapCam() { camC.set(H.x, 0, H.z); cam2.x = H.x; cam2.z = H.z; }
 function update(dt, t) {
   const play = G.mode === 'play';
   const locked = G.uiLock > 0 || !!G.question;
@@ -895,7 +909,7 @@ function update(dt, t) {
     }
     H.y = damp(H.y || 0, gy(H.x, H.z), 14, dt); hero.position.set(H.x, H.y + rideLift(t), H.z); hero.quaternion.copy(camera.quaternion); heroShadow.position.set(H.x, H.y + .02, H.z);
     heroFrame(t);
-    streamChunks(H.x, H.z);
+    if (!VIEW2D) streamChunks(H.x, H.z);
     for (const m of mons) if (m) monUpdate(m, locked && !G.question ? 0 : dt, t);
     buddyUpdate(dt, t); eggsUpdate(dt, t);
     const n = nearest(); $('bAct').classList.toggle('on', !!n);
@@ -909,6 +923,13 @@ function update(dt, t) {
     if (u.life <= 0) { scene.remove(s); s.material.dispose(); sparks.splice(i, 1); } }
   lifeUpdate(dt, t);
   if (NPC.mesh) { setFrame(NPC.mesh, Math.floor(t * 1.6) % 2, 0); NPC.mesh.quaternion.copy(camera.quaternion); }
+  if (VIEW2D) {
+    const lead = 1.6;
+    cam2.x = damp(cam2.x, H.x + H.vx / 6.2 * lead, 4, dt);
+    cam2.z = damp(cam2.z, H.z + H.vz / 6.2 * lead * .6, 4, dt);
+    if (G.mode === 'title') { cam2.x = VILLAGE.x + Math.sin(t * .05) * 6; cam2.z = VILLAGE.z + 2; }
+    if (resized2D) { const mx = VW / (2 * cam2.scale), mz = VH / (2 * cam2.scale); cam2.x = clamp(cam2.x, mx, Math.max(mx, MW - mx)); cam2.z = clamp(cam2.z, mz, Math.max(mz, MH - mz)); }
+  }
   // camera: smooth follow with a little lead in the walking direction
   const lead = 1.6; camT.set(H.x + H.vx / 6.2 * lead, 0, H.z + H.vz / 6.2 * lead * .6);
   camC.x = damp(camC.x, camT.x, 4, dt); camC.z = damp(camC.z, camT.z, 4, dt);
@@ -934,9 +955,260 @@ function drs(fps) { if (TEST) return; let n = prNow; if (fps < 30) n = Math.max(
   if (fps < 24 && sun.castShadow && prNow <= .56) { sun.castShadow = false; } }
 function loop() {
   requestAnimationFrame(loop); const dt = Math.min(.05, clock.getDelta()), t = clock.elapsedTime;
-  update(dt, t); focusOnHero(); composer.render();
+  update(dt, t);
+  if (VIEW2D) draw2D(dt, t); else { focusOnHero(); composer.render(); }
   if (snapWant) { const r = snapWant; snapWant = null; r(true); }
   fpsAcc += dt; fpsN++; if (fpsAcc > 1) { G.fps = Math.round(fpsN / fpsAcc); fpsAcc = fpsN = 0; drs(G.fps); }
+}
+
+// ---------- 2D renderer: completely 2D overworld ----------
+let heroStarsCanvas = null, heroStarsKey = '';
+
+function build2DTiles() {
+  const water = v => cv(16, 16, g => {
+    const r = rng(700 + v * 17);
+    px(g, v % 2 ? '#2c6d78' : '#317480', 0, 0, 16, 16);
+    for (let i = 0; i < 10; i++) px(g, r() < .5 ? '#3b818c' : '#28606b', r() * 16 | 0, r() * 16 | 0, r() < .3 ? 2 : 1, r() < .3 ? 2 : 1);
+    for (let i = 0; i < 3; i++) { const y = (v * 5 + i * 5) % 16; px(g, '#8fd6d2', 1 + (r() * 12 | 0), y, 4 + (r() * 5 | 0), 1); }
+    for (let i = 0; i < 4; i++) px(g, '#bfe8e0', r() * 14 | 0, r() * 14 | 0, 1, 1);
+  });
+  const cliff = v => cv(16, 16, g => {
+    const r = rng(900 + v * 13);
+    px(g, '#6f665a', 0, 0, 16, 16);
+    for (let i = 0; i < 20; i++) px(g, r() < .5 ? '#83796b' : '#5d554b', r() * 16 | 0, r() * 16 | 0, r() < .3 ? 2 : 1, 1);
+    px(g, '#4f9032', 0, 0, 16, 2);
+    for (let x = 0; x < 16; x++) if (hash(x, v, 7) < .7) px(g, '#4f9032', x, 2, 1, 1 + (hash(x, v, 8) * 2 | 0));
+    px(g, '#3a3028', 0, 14, 16, 2);
+  });
+  TILE2D.water = [0, 1, 2, 3].map(water);
+  TILE2D.cliff = [0, 1, 2, 3].map(cliff);
+}
+
+function resize2D() {
+  VW = innerWidth; VH = innerHeight;
+  DPR = Math.min(devicePixelRatio || 1, 2);
+  cv2d.width = Math.max(1, Math.floor(VW * DPR));
+  cv2d.height = Math.max(1, Math.floor(VH * DPR));
+  cv2d.style.width = VW + 'px'; cv2d.style.height = VH + 'px';
+  if (g2) { g2.setTransform(DPR, 0, 0, DPR, 0, 0); g2.imageSmoothingEnabled = false; }
+  cam2.scale = clamp(VW < VH ? VW / 24 : Math.min(VW, VH) / 26, 14, 52);
+  if (!resized2D) { cam2.x = VILLAGE.x; cam2.z = VILLAGE.z; resized2D = true; }
+}
+
+function worldToScreen(x, y, z) { return [(x - cam2.x) * cam2.scale + VW / 2, (z - cam2.z) * cam2.scale + VH / 2 - y * cam2.scale]; }
+
+function shadow2D(sx, sy, w, h, a = .32) {
+  g2.save(); g2.globalAlpha = a; g2.fillStyle = '#1b2418';
+  g2.beginPath(); g2.ellipse(sx, sy, w / 2, h / 2, 0, 0, Math.PI * 2); g2.fill(); g2.restore();
+}
+
+function drawMesh2D(mesh, sx, sy, scale, alpha = 1) {
+  const sh = mesh && mesh.userData.sheet, f = mesh && mesh.userData.frame;
+  if (!sh) return;
+  const fr = f || { col: 0, row: 0, flip: false };
+  const ppu = mesh.userData.ppu || 24;
+  const dw = sh.fw / ppu * scale, dh = sh.fh / ppu * scale;
+  g2.save(); g2.globalAlpha *= alpha; g2.imageSmoothingEnabled = false;
+  g2.translate(sx - dw / 2, sy - dh);
+  g2.scale(fr.flip ? -1 : 1, 1);
+  g2.drawImage(sh.img, fr.col * sh.fw, fr.row * sh.fh, sh.fw, sh.fh, 0, 0, dw, dh);
+  g2.restore();
+}
+
+function drawChar2D(mesh, sx, sy, scale, t, data) {
+  if (!mesh) return;
+  const sh = mesh.userData.sheet; if (!sh) return;
+  const ppu = mesh.userData.ppu || 24;
+  const dw = sh.fw / ppu * scale, dh = sh.fh / ppu * scale;
+  shadow2D(sx, sy + 1, dw * 1.15, Math.max(4, dh * .28), .34);
+  drawMesh2D(mesh, sx, sy, scale, 1);
+  if (data && data.guard != null && data.guard > 0 && data.shield && data.shield.material && data.shield.material.map && data.shield.material.map.image) {
+    const img = data.shield.material.map.image;
+    const sw = Math.max(18, dw * 1.2);
+    g2.save(); g2.globalAlpha = .35 + .65 * (data.guard / (data.maxGuard || 1)); g2.drawImage(img, sx - sw / 2, sy - dh * 1.25 - sw / 2, sw, sw); g2.restore();
+  }
+  if (mesh === hero.userData.spr) {
+    const key = H.hp + '/' + H.maxHp;
+    if (key !== heroStarsKey) { heroStarsCanvas = starRow(H.hp, H.maxHp); heroStarsKey = key; }
+    if (heroStarsCanvas) { const w = 2.15 * scale, h = w * 9 / (H.maxHp * 9 + 1); g2.drawImage(heroStarsCanvas, sx - w / 2, sy - dh - h - 4, w, h); }
+  }
+  if (data && data.glint && data.mesh === mesh) {
+    g2.save(); g2.globalAlpha = .8; g2.fillStyle = '#fff8d0'; g2.fillRect(sx - 1, sy - dh - 8, 2, 6); g2.fillRect(sx - 4, sy - dh - 5, 8, 2); g2.restore();
+  }
+}
+
+function drawHouse2D(p, sx, sy, scale) {
+  const w = p.w * scale, d = p.d * scale, oh = Math.max(2, scale * .35);
+  g2.save(); g2.globalAlpha = .3; g2.fillStyle = '#1b2418'; g2.fillRect(sx - w / 2 + oh * .6, sy - d / 2 + oh * .8, w + oh * 2, d + oh * 2); g2.restore();
+  const roof = p.scheme === 'red' ? '#c4553e' : '#3e6fb8';
+  const dark = shade(roof, -48), light = shade(roof, 32);
+  g2.fillStyle = dark; g2.fillRect(sx - w / 2 - oh, sy - d / 2 - oh, w + oh * 2, d + oh * 2);
+  g2.fillStyle = roof; g2.fillRect(sx - w / 2, sy - d / 2, w, d);
+  g2.save(); g2.beginPath(); g2.rect(sx - w / 2, sy - d / 2, w, d); g2.clip();
+  g2.strokeStyle = 'rgba(0,0,0,.16)'; g2.lineWidth = Math.max(1, scale * .07);
+  for (let x = sx - w / 2; x < sx + w / 2; x += Math.max(8, scale * 2)) { g2.beginPath(); g2.moveTo(x, sy - d / 2); g2.lineTo(x, sy + d / 2); g2.stroke(); }
+  for (let y = sy - d / 2; y < sy + d / 2; y += Math.max(8, scale * 2)) { g2.beginPath(); g2.moveTo(sx - w / 2, y); g2.lineTo(sx + w / 2, y); g2.stroke(); }
+  g2.restore();
+  g2.fillStyle = light; g2.fillRect(sx - w / 2 - oh, sy - d / 2 - oh, w + oh * 2, Math.max(2, scale * .5));
+  // door and windows on the front (south) face
+  g2.fillStyle = '#4a2c18'; g2.fillRect(sx - Math.max(4, w * .09), sy + d / 2 - Math.max(8, d * .22), Math.max(8, w * .18), Math.max(8, d * .22));
+  g2.fillStyle = '#9fd8f0';
+  g2.fillRect(sx - w * .32, sy - d * .18, Math.max(6, w * .14), Math.max(6, d * .16));
+  g2.fillRect(sx + w * .18, sy - d * .18, Math.max(6, w * .14), Math.max(6, d * .16));
+  // chimney
+  g2.fillStyle = '#8a6a52'; g2.fillRect(sx + w * .28, sy - d / 2 - Math.max(10, d * .35), Math.max(6, w * .1), Math.max(10, d * .3));
+}
+
+function drawFire2D(p, sx, sy, scale, t) {
+  const flick = .8 + Math.sin(t * 17) * .1 + Math.sin(t * 7.3) * .1;
+  const grd = g2.createRadialGradient(sx, sy - scale, 0, sx, sy - scale, 3.4 * scale);
+  grd.addColorStop(0, `rgba(255,210,120,${.55 * flick})`); grd.addColorStop(.45, 'rgba(255,130,50,.28)'); grd.addColorStop(1, 'rgba(255,100,30,0)');
+  g2.fillStyle = grd; g2.beginPath(); g2.arc(sx, sy - scale, 3.4 * scale, 0, Math.PI * 2); g2.fill();
+  g2.strokeStyle = '#5a3618'; g2.lineWidth = Math.max(2, scale * .22); g2.lineCap = 'round';
+  g2.beginPath(); g2.moveTo(sx - scale * .8, sy); g2.lineTo(sx + scale * .5, sy - scale * .4); g2.stroke();
+  g2.beginPath(); g2.moveTo(sx + scale * .7, sy); g2.lineTo(sx - scale * .4, sy - scale * .35); g2.stroke();
+  const cols = ['#ffb02e', '#fff3b0', '#e8551e'];
+  for (let i = 0; i < 3; i++) {
+    const h = (scale * (.7 + .18 * Math.sin(t * 11 + i * 2))) * (i === 1 ? 1.15 : 1);
+    const x = sx + Math.sin(t * 6 + i * 2.1) * scale * .22;
+    g2.fillStyle = cols[i]; g2.beginPath(); g2.ellipse(x, sy - scale * .55 - h / 2, scale * .28, h, 0, 0, Math.PI * 2); g2.fill();
+  }
+}
+
+function drawCircle2D(p, sx, sy, scale, t) {
+  const r = 1.8 * scale;
+  g2.save(); g2.globalAlpha = .75; g2.strokeStyle = '#7ee8ff'; g2.lineWidth = Math.max(2, scale * .18);
+  g2.beginPath(); g2.arc(sx, sy - scale * .4, r, 0, Math.PI * 2); g2.stroke();
+  g2.globalAlpha = .5; g2.lineWidth = Math.max(1, scale * .08);
+  for (let i = 0; i < 18; i++) { const a = t * .6 + i / 18 * Math.PI * 2; g2.beginPath(); g2.arc(sx + Math.cos(a) * (r + 4), sy - scale * .4 + Math.sin(a) * (r + 4), Math.max(1.5, scale * .08), 0, Math.PI * 2); g2.stroke(); }
+  g2.restore();
+}
+
+function drawBoat2D(p, sx, sy, scale, t) {
+  shadow2D(sx, sy + 1, 2.2 * scale, 1 * scale, .3);
+  g2.save(); g2.translate(sx, sy - scale * .8); g2.rotate(.15);
+  g2.fillStyle = '#6b4226'; g2.beginPath(); g2.ellipse(0, 0, 1.5 * scale, .7 * scale, 0, 0, Math.PI * 2); g2.fill();
+  g2.fillStyle = '#4a2c16'; g2.beginPath(); g2.ellipse(0, -scale * .15, 1.2 * scale, .45 * scale, 0, 0, Math.PI * 2); g2.fill();
+  g2.fillStyle = '#8a5a3a'; g2.fillRect(-scale * .1, -scale * 1.1, scale * .2, scale * .8);
+  g2.restore();
+}
+
+function drawStepRock2D(p, sx, sy, scale, t) {
+  g2.save(); g2.globalAlpha = .5; g2.strokeStyle = '#dff6f2'; g2.lineWidth = Math.max(1, scale * .1);
+  g2.beginPath(); g2.ellipse(sx, sy - scale * .2, 1.4 * scale, .6 * scale, 0, 0, Math.PI * 2); g2.stroke(); g2.restore();
+  g2.fillStyle = '#8a877c'; g2.beginPath(); g2.ellipse(sx, sy - scale * .55, 1 * scale, .7 * scale, 0, 0, Math.PI * 2); g2.fill();
+  g2.fillStyle = '#a8a496'; g2.beginPath(); g2.ellipse(sx - scale * .15, sy - scale * .8, .6 * scale, .4 * scale, 0, 0, Math.PI * 2); g2.fill();
+}
+
+function drawProp2D(p, sx, sy, scale, t) {
+  const type = p.type;
+  if (type === 'oak' || type === 'pine') {
+    const img = ART['tree_' + type]; if (!img) return;
+    shadow2D(sx, sy + 1, p.s * scale * 1.25, p.s * scale * .5, .3);
+    const h = p.s * scale, w = h * img.width / img.height;
+    g2.drawImage(img, sx - w / 2, sy - h, w, h); return;
+  }
+  if (type === 'house') { drawHouse2D(p, sx, sy, scale); return; }
+  if (type === 'npc') { if (NPC.mesh) drawChar2D(NPC.mesh, sx, sy, scale, t, NPC); return; }
+  if (type === 'fire') { drawFire2D(p, sx, sy, scale, t); return; }
+  if (type === 'circle') { drawCircle2D(p, sx, sy, scale, t); return; }
+  if (type === 'boat') { drawBoat2D(p, sx, sy, scale, t); return; }
+  if (type === 'steprock') { drawStepRock2D(p, sx, sy, scale, t); return; }
+  if (type === 'tent') {
+    shadow2D(sx, sy + 1, 2.8 * scale, 1.2 * scale, .3);
+    const w = 2.4 * scale, h = 1.9 * scale;
+    g2.fillStyle = '#d8c39a'; g2.beginPath(); g2.moveTo(sx - w / 2, sy); g2.lineTo(sx, sy - h); g2.lineTo(sx + w / 2, sy); g2.closePath(); g2.fill();
+    g2.fillStyle = '#8a5a3a'; g2.fillRect(sx - Math.max(2, w * .06), sy - h * .35, Math.max(4, w * .12), h * .35);
+    g2.strokeStyle = 'rgba(90,54,24,.35)'; g2.lineWidth = Math.max(1, scale * .06); g2.stroke();
+    return;
+  }
+  const key = type === 'barrel' ? 'crate' : type === 'log' ? 'bark' : type;
+  const mat = MAT[key] || MAT[type];
+  const img = mat && mat.map && mat.map.image;
+  if (!img) return;
+  const dims = GEO[type] || GEO[key] || [img.width, img.height];
+  let sz = 1;
+  if (type === 'bush') sz = 1.3; else if (type === 'stump') sz = .9; else if (type === 'lamp') sz = 1.5; else if (type === 'sign') sz = 1.1; else if (type === 'fence') sz = 1; else if (type === 'nest') sz = p.big ? 3.2 : 2; else if (type === 'crate') sz = .7; else if (type === 'barrel') sz = .8; else if (type === 'log') sz = 1.5;
+  const dw = sz * scale, dh = sz * scale * dims[1] / dims[0];
+  if (type === 'lamp') {
+    g2.save(); g2.globalAlpha = .45; const grd = g2.createRadialGradient(sx, sy - dh, 0, sx, sy - dh, 2.2 * scale);
+    grd.addColorStop(0, 'rgba(255,230,160,.8)'); grd.addColorStop(1, 'rgba(255,200,100,0)'); g2.fillStyle = grd; g2.beginPath(); g2.arc(sx, sy - dh, 2.2 * scale, 0, Math.PI * 2); g2.fill(); g2.restore();
+  }
+  shadow2D(sx, sy + 1, dw * 1.1, Math.max(4, dh * .35), .3);
+  g2.drawImage(img, sx - dw / 2, sy - dh, dw, dh);
+}
+
+function drawSlash2D(q, k, scale) {
+  const a0 = -Math.PI * .42, a1 = Math.PI * .42;
+  g2.save(); g2.globalAlpha = (1 - k) * .8; g2.strokeStyle = '#bff6ff'; g2.lineCap = 'round'; g2.lineWidth = Math.max(2, q.W * scale * 2);
+  g2.beginPath();
+  for (let i = 0; i <= 20; i++) {
+    const a = a0 + (a1 - a0) * i / 20, rr = q.R * (1 + k * .08);
+    const sx = (Math.sin(a) * rr - cam2.x) * scale + VW / 2, sy = (Math.cos(a) * rr - cam2.z) * scale + VH / 2;
+    if (i === 0) g2.moveTo(sx, sy); else g2.lineTo(sx, sy);
+  }
+  g2.stroke(); g2.restore();
+}
+
+function draw2D(dt, t) {
+  if (!g2) return;
+  if (VW !== innerWidth || VH !== innerHeight) resize2D();
+  g2.setTransform(DPR, 0, 0, DPR, 0, 0);
+  g2.imageSmoothingEnabled = false;
+  g2.fillStyle = '#2b3a2a'; g2.fillRect(0, 0, VW, VH);
+  const s = cam2.scale;
+  let ox = 0, oy = 0;
+  if (shakeT > 0) { ox = (Math.random() - .5) * shakeA * 10; oy = (Math.random() - .5) * shakeA * 10; }
+  const x0 = clamp(Math.floor(cam2.x - VW / (2 * s) - 1), 0, MW - 1);
+  const x1 = clamp(Math.ceil(cam2.x + VW / (2 * s) + 1), 0, MW - 1);
+  const z0 = clamp(Math.floor(cam2.z - VH / (2 * s) - 1), 0, MH - 1);
+  const z1 = clamp(Math.ceil(cam2.z + VH / (2 * s) + 1), 0, MH - 1);
+  for (let z = z0; z <= z1; z++) for (let x = x0; x <= x1; x++) {
+    const code = MAP[z * MW + x];
+    let img;
+    if (code === T_WATER) img = TILE2D.water[((Math.floor(t * 3 + x * .7 + z * 1.3)) % 4 + 4) % 4];
+    else if (code === T_CLIFF) img = TILE2D.cliff[(hash(x, z, 4) * 4) | 0];
+    else { const name = TILE_NAME[code]; if (!name) continue; img = TILE[name][(hash(x, z, 2) * 4) | 0]; }
+    const dx = (x - cam2.x) * s + VW / 2 + ox, dy = (z - cam2.z) * s + VH / 2 + oy;
+    g2.drawImage(img, 0, 0, 16, 16, dx, dy, s, s);
+  }
+  const list = [];
+  for (const arr of PROPS.values()) for (const p of arr) {
+    const sx = (p.x - cam2.x) * s + VW / 2 + ox, sy = (p.z - cam2.z) * s + VH / 2 + oy;
+    if (sx < -240 || sx > VW + 240 || sy < -240 || sy > VH + 240) continue;
+    list.push({ kind: 'prop', p, z: p.z, sx, sy });
+  }
+  const addChar = (mesh, x, z, data) => {
+    if (!mesh) return;
+    const sx = (x - cam2.x) * s + VW / 2 + ox, sy = (z - cam2.z) * s + VH / 2 + oy;
+    if (sx < -240 || sx > VW + 240 || sy < -240 || sy > VH + 240) return;
+    list.push({ kind: 'char', mesh, data, z, sx, sy });
+  };
+  addChar(hero.userData.spr, H.x, H.z, H);
+  for (const m of mons) if (m && !m.dead && m.mesh.visible) addChar(m.mesh, m.x, m.z, m);
+  if (buddy) addChar(buddy.mesh, buddy.x, buddy.z, buddy);
+  for (const w of wilds) if (w.mesh) addChar(w.mesh, w.x, w.z, w);
+  for (const e of eggs) if (e.mesh) addChar(e.mesh, e.x, e.z, e);
+  if (incubator && incubator.mesh) addChar(incubator.mesh, NEST.x, NEST.z, incubator);
+  if (carryMesh) addChar(carryMesh, H.x, H.z, H);
+  list.sort((a, b) => a.z - b.z);
+  for (const d of list) {
+    if (d.kind === 'prop') drawProp2D(d.p, d.sx, d.sy, s, t);
+    else drawChar2D(d.mesh, d.sx, d.sy, s, t, d.data);
+  }
+  for (let i = SLASH2.length - 1; i >= 0; i--) {
+    const q = SLASH2[i]; q.life -= dt;
+    if (q.life <= 0) { SLASH2.splice(i, 1); continue; }
+    drawSlash2D(q, 1 - q.life / q.max, s);
+  }
+  for (const b of birds) {
+    const sx = (b.position.x - cam2.x) * s + VW / 2 + ox, sy = (b.position.z - cam2.z) * s + VH / 2 + oy;
+    if (sx > -40 && sx < VW + 40 && sy > -40 && sy < VH + 40) { g2.save(); g2.translate(sx, sy); g2.fillStyle = '#2a2a3a'; g2.fillRect(-4, -1, 8, 2); g2.restore(); }
+  }
+  for (const f of flies) {
+    const sx = (f.position.x - cam2.x) * s + VW / 2 + ox, sy = (f.position.z - cam2.z) * s + VH / 2 + oy;
+    if (sx > -20 && sx < VW + 20 && sy > -20 && sy < VH + 20) { g2.save(); g2.globalAlpha = .8; g2.fillStyle = '#fff6d6'; g2.beginPath(); g2.arc(sx, sy, 1.5, 0, Math.PI * 2); g2.fill(); g2.restore(); }
+  }
 }
 
 // ---------- boot ----------
@@ -944,7 +1216,7 @@ async function startGame(cont) {
   if (cont) load(); else { LS.removeItem('ds7'); }
   makeEggs(); if (incubator) makeIncubatorEgg(); if (H.carry) { carryMesh = spriteMesh(sheet(eggCanvas(H.carry), 14, 17), 22, .4); scene.add(carryMesh); }
   if (G.buddy) setBuddy(G.buddy);
-  streamChunks(H.x, H.z, true); snapCam();
+  if (!VIEW2D) streamChunks(H.x, H.z, true); snapCam();
   G.mode = 'play'; $('hud').classList.remove('hidden'); $('hudPortrait').innerHTML = ''; $('hudPortrait').append(FF.artPortrait(`heroes/${HK}_portrait.png`, 56)); hud();
   G.elderPending = !cont && !TEST;
   toast(MOBILE ? 'Joystick to move · ⚔ sword · ↻ roll · E talk' : 'WASD move · Shift run · J sword · K roll · E interact');
@@ -952,7 +1224,7 @@ async function startGame(cont) {
 (async () => {
   try {
     BLOB = ntex(cv(16, 16, g => { for (let y = 0; y < 16; y++) for (let x = 0; x < 16; x++) { const d = Math.hypot(x - 7.5, y - 7.5) / 8; if (d < 1) px(g, `rgba(30,20,40,${(.5 * (1 - d * d)).toFixed(2)})`, x, y); } }));
-    makeTiles(); buildMap(); buildHeights(); buildProps();
+    makeTiles(); build2DTiles(); buildMap(); buildHeights(); buildProps();
     await Promise.race([document.fonts.load('600 28px "Pixelify Sans"'), sleep(2500)]).catch(() => {});
     const im = async (k, p) => { ART[k] = await loadImg(p); };
     await Promise.all([im('tree_oak', 'assets/gen/textures/tree_oak.png'), im('tree_pine', 'assets/gen/textures/tree_pine.png'), ...MON_KINDS.map(async k => { SHEETS['mon_' + k] = sheet(await loadImg(`assets/sprites/mon_${k}.png`), 56, 52); }),
@@ -960,7 +1232,11 @@ async function startGame(cont) {
       ...Object.keys(HEROES10).map(async k => { HERO_SHEETS[k] = sheet(await loadImg(`assets/sprites/hero_${k}.png`), 96, 96); }), (async () => { SHEETS.elder = sheet(await loadImg('assets/sprites/npc_elder.png'), 34, 48); })(),
       ...Object.keys(CLANS).map(async c => { SHEETS['dragon_' + c] = sheet(await loadImg(`assets/sprites/dragonv9_${c}.png`), 64, 56); })]);
     makeShared(); makeWater(); makeMotes(); makeHero(); makeMonsters(); makeLife();
-    setupPost(); resize(); streamChunks(H.x, H.z, true); snapCam();
+    if (!VIEW2D) setupPost();
+    resize();
+    if (!VIEW2D) streamChunks(H.x, H.z, true);
+    snapCam();
+    if (VIEW2D) { document.body.classList.add('view2d'); resize2D(); }
     Object.assign(FF.X, { G, sfx, SHEETS, CLANS, isMuted: () => muted, toggleMute });
     FF.preloadArt(); document.querySelector('#dialog .more').src = FF.HAND_URL;
     $('loading').classList.add('hidden');
@@ -1001,7 +1277,7 @@ function chooseHero() {
 // ---------- test hooks ----------
 Object.assign(G, {
   H, mons, eggs, wilds, get incubator() { return incubator; }, startGame, interact, attack, roll, openMenu, setBuddy,
-  teleport: (x, z) => { H.x = x; H.z = z; snapCam(); streamChunks(x, z, true); },
+  teleport: (x, z) => { H.x = x; H.z = z; snapCam(); if (!VIEW2D) streamChunks(x, z, true); },
   frame: () => new Promise(r => { snapWant = r; }),
   toggleRide, CAMP, chooseHero, setHeroKind, gy: (x, z) => gy(x, z),
   setCam: (pitch, dist) => { CAM.pitch = pitch; CAM.dist = Math.max(CAM_MIN, dist); }, chunkKeys: () => [...chunks.keys()],
